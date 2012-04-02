@@ -65,7 +65,7 @@ Add, get or remove a listener for "beforechange" or "change" events. This method
 
 This method follows the same API as D3's [dispatch.on](/mbostock/d3/wiki/Internals#wiki-dispatch_on). If *listener* is specified and non-null, sets the callback function for events of the specified *type* and returns the context; any existing listener for the same *type* will be replaced. If *listener* is specified and null, clears the callback function for events of the specified *type* (if any) and returns the context. If *listener* is not specified, returns the current callback function, if any. The *type* can be further qualified with a namespace so that multiple listeners can receive the same events; for example, you might use "beforechange.foo" and "beforechange.bar" to register two listeners for beforechange events.
 
-Here's how you might display the most recent update time:
+Given an element with the id "update-time", here's how you might display the most recent update time:
 
 ```js
 context.on("change", function(start, stop) {
