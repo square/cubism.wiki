@@ -20,16 +20,6 @@ var metrics = [
 ];
 ```
 
-Lastly, by binding the metrics to a selection, you can create a horizon chart per metric:
-
-```js
-d3.select("body").selectAll(".horizon")
-    .data(metrics)
-  .enter().append("div")
-    .attr("class", "horizon")
-    .call(horizon);
-```
-
 Equivalently, you could use `cube.metric` as the [metric accessor](#wiki-metric), and simplify the definition of the metrics as an array of strings:
 
 ```js
@@ -56,6 +46,16 @@ var metrics = [
  "de",  
  "fr"
 ];
+```
+
+Lastly, by binding the metrics to a selection, you can create a horizon chart per metric:
+
+```js
+d3.select("body").selectAll(".horizon")
+    .data(metrics)
+  .enter().append("div")
+    .attr("class", "horizon")
+    .call(horizon);
 ```
 
 <a name="_horizon" href="#wiki-_horizon">#</a> **horizon**(*selection*)
