@@ -70,17 +70,17 @@ Get or set the horizon mode, which controls how negative values are displayed. I
 
 * **mirror** mode inverts negative values, equivalent to taking the absolute value.
 
-<a name="height" href="#wiki-height">#</a> horizon.**height**([*height*])
+<a name="height" href="#wiki-height">#</a> horizon.**height**([*pixels*])
 
-Get or set the chart height in pixels.
+Get or set the chart height in pixels. If *height* is specified, sets the chart height to the specified value in *pixels*. If *height* is not specified, returns the current height, which defaults to 40 pixels.
 
 <a name="metric" href="#wiki-metric">#</a> horizon.**metric**([*metric*])
 
-Get or set the chart metric.
+Get or set the chart metric accessor. If *metric* is specified, sets the chart metric accessor. The *metric* may be specified either as a single [metric](Metric), or as a function that returns a metric. If *metric* is not specified, returns the current metric accessor, which defaults to the identity function. When the metric is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`).
 
 <a name="extent" href="#wiki-extent">#</a> horizon.**extent**([*extent*])
 
-Get or set the chart extent (if not automatic).
+Get or set the chart extent (if not automatic). If *extent* is specified, sets the chart extent accessor. The *extent* may be specified either as an array of two numbers, or as a function that returns such an array. If *extent* is not specified, returns the current extent accessor, which defaults to null. When the extent is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`). If the extent is null, it will be computed automatically via [metric.extent](Metric#wiki-extent).
 
 <a name="title" href="#wiki-title">#</a> horizon.**title**([*title*])
 
