@@ -4,7 +4,16 @@ The Cubism namespace.
 
 <a name="context" href="#wiki-context">#</a> cubism.**context**()
 
-Create a new [context](Context).
+Create a new [context](Context), which specifies the resolution and duration of metrics to visualize. For example, you might say:
+
+```js
+var context = cubism.context()
+    .serverDelay(3e4) // allow 30 seconds of collection lag
+    .step(3e5) // five minutes per value
+    .size(1920); // fetch 1920 values (1080p)
+```
+
+Contexts are required to create sources (such as [Cube](Cube) and [Graphite](Graphite)), which are in turn required to create [metrics](Metric). Contexts are also required to create charts (such as [horizon charts](Horizon) and [comparison charts](Comparison)).
 
 <a name="version" href="#wiki-version">#</a> cubism.**version**
 
