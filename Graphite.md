@@ -9,7 +9,7 @@ var context = cubism.context(), // a default context
 
 <a name="metric" href="#wiki-metric">#</a> graphite.**metric**(*expression*)
 
-Creates a new [metric](Metric) for the given Graphite *expression*. For example, if you were using Graphite in conjunction with [Collectd](http://collectd.org/)'s [CPU plugin](http://collectd.org/wiki/index.php/Plugin:CPU), you could monitor the PCU utilization of the machine "foo" by saying:
+Creates a new [metric](Metric) for the given Graphite *expression*. For example, if you were using Graphite in conjunction with [Collectd](http://collectd.org/)'s [CPU plugin](http://collectd.org/wiki/index.php/Plugin:CPU), you could monitor the CPU utilization of the machine "foo" by saying:
 
 ```js
 var foo = graphite.metric("sumSeries(nonNegativeDerivative(exclude(foo.cpu.*.*,'idle')))");
