@@ -4,7 +4,7 @@ The Cubism namespace.
 
 <a name="context" href="#wiki-context">#</a> cubism.**context**()
 
-Create a new context.
+Create a new [context](Context).
 
 <a name="version" href="#wiki-version">#</a> cubism.**version**
 
