@@ -7,15 +7,16 @@ var context = cubism.context(), // a default context
     horizon = context.horizon(); // a default horizon chart
 ```
 
-Next you'll need an array of metrics to visualize, which typically requires a source, such as [Graphite](Graphite):
+Next you'll need an array of metrics to visualize, which typically requires a source, such as [Cube](Cube):
 
 ```js
-var graphite = context.graphite("http://graphite.example.com");
+var cube = context.cube("http://cube.example.com");
 
 var metrics = [
-  graphite.metric("sumSeries(nonNegativeDerivative(exclude(foo.cpu.*.*,'idle')))"),  
-  graphite.metric("sumSeries(nonNegativeDerivative(exclude(bar.cpu.*.*,'idle')))"),  
-  graphite.metric("sumSeries(nonNegativeDerivative(exclude(baz.cpu.*.*,'idle')))")
+  cube.metric("sum(request.eq(language,'en'))"),
+  cube.metric("sum(request.eq(language,'es'))"),
+  cube.metric("sum(request.eq(language,'de'))"),
+  cube.metric("sum(request.eq(language,'fr'))")
 ];
 ```
 
@@ -29,29 +30,31 @@ d3.select("body").selectAll(".horizon")
     .call(horizon);
 ```
 
-Equivalently, you could use `graphite.metric` as the metric accessor function, and simplify the definition of the metrics as an array of strings:
+Equivalently, you could use `cube.metric` as the metric accessor function, and simplify the definition of the metrics as an array of strings:
 
 ```js
 var horizon = context.horizon()
-    .metric(graphite.metric); // convert string to metric
+    .metric(cube.metric);
 
 var metrics = [
- "sumSeries(nonNegativeDerivative(exclude(foo.cpu.*.*,'idle')))",  
- "sumSeries(nonNegativeDerivative(exclude(bar.cpu.*.*,'idle')))",  
- "sumSeries(nonNegativeDerivative(exclude(baz.cpu.*.*,'idle')))"
+ "sum(request.eq(language,'en'))",
+ "sum(request.eq(language,'es'))",
+ "sum(request.eq(language,'de'))",
+ "sum(request.eq(language,'fr'))"
 ];
 ```
 
-You could also go one step further and use an array of hosts:
+You could also go one step further and use an array of languages:
 
 ```js
 var horizon = context.horizon()
-    .metric(function(d) { return graphite.metric("sumSeries(nonNegativeDerivative(exclude(" + d + ".cpu.*.*,'idle')))"); }); // convert host name to metric
+    .metric(function(d) { return cube.metric("sum(request.eq(language,'" + d + "'))"); });
 
 var metrics = [
- "foo",  
- "bar",
- "baz"
+ "en",
+ "es",
+ "de",  
+ "fr"
 ];
 ```
 
