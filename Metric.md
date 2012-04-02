@@ -32,9 +32,23 @@ Derive a new metric by multiplying this metric by another metric or constant. If
 
 Derive a new metric by dividing this metric by another metric or constant. If *operand* is a metric, returns a new metric that represents this metric divided by *operand*. Otherwise, *operand* is implicitly converted to a [constant](Context#wiki-constant).
 
+For example, if the context step interval is five minutes, you can convert a count metric to a per-second rate by dividing by 300 (5 * 60):
+
+```js
+var requestsPerSecond = cube.metric("sum(request)").divide(5 * 60);
+```
+
 <a name="shift" href="#wiki-shift">#</a> metric.**shift**(*offset*)
 
 Derive a new metric by time-shifting this metric by the specified *offset* in milliseconds. Unless you have a time machine, the *offset* should be negative.
+
+For example, to compare the number of requests this week to the number of requests last week, you might say:
+
+```js
+var requestsThisWeek = cube.metric("sum(request)"),
+    requestsLastWeek = requestsThisWeek.shift(-7 * 24 * 60 * 60 * 1000),
+    changeInRequests = requestsThisWeek.subtract(requestsLastWeek);
+```
 
 <a name="on" href="#wiki-on">#</a> metric.**on**(*type*[, *listener*])
 
