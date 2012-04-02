@@ -1,6 +1,8 @@
 > [API Reference](API-Reference)
 
-A context keeps track of the metric resolution (the [step](#wiki-step), in milliseconds) and the number of metric values to fetch and display (the [size](#wiki-size)). Contexts are the root object of any Cubism dashboard, and are used to create charts and metrics, while keeping them in-sync. To create a default context, say:
+A context keeps track of the metric resolution (the [step](#wiki-step), in milliseconds) and the number of metric values to fetch and display (the [size](#wiki-size)). Contexts are the root object of any Cubism dashboard, and are used to create charts and metrics, while keeping them in-sync.
+
+To create a default context, say:
 
 ```js
 var context = cubism.context();
