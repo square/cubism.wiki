@@ -13,7 +13,7 @@ var context = cubism.context()
     .size(1920); // fetch 1920 values (1080p)
 ```
 
-Contexts are required to create sources (so as to talk to [Cube](Cube) or [Graphite](Graphite)), which are in turn required to create [metrics](Metric). Contexts are also required to create charts (such as [horizon charts](Horizon) and [comparison charts](Comparison)). Contexts are what keeps everything in-sync.
+Contexts are required to create sources (so as to talk to [Cube](Cube) or [Graphite](Graphite)), which are in turn required to create [metrics](Metric). Contexts are also required to create charts (such as [horizon charts](Horizon) and [comparison charts](Comparison)). Contexts keep everything in-sync.
 
 <a name="version" href="#wiki-version">#</a> cubism.**version**
 
