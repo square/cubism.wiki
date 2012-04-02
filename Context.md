@@ -21,19 +21,19 @@ Contexts are required to create sources (such as [Cube](#wiki-cube) and [Graphit
 
 <a name="step" href="#wiki-step">#</a> context.**step**([*step*])
 
-Get or set the context step in milliseconds.
+Get or set the context step in milliseconds. If *step* is specified, sets the new context step and returns the context; if *step* is not specified, returns the current step. The step defaults to ten seconds (1e4). Note: the step cannot be changed after the context is initialized, which occurs shortly after creation via a brief timeout.
 
 <a name="size" href="#wiki-size">#</a> context.**size**([*size*])
 
-Get or set the context size in number of values.
+Get or set the context size in number of values. If *size* is specified, sets the new context size and returns the context; if *size* is not specified, returns the current size. The size defaults to 1440 (four hours at the default step of ten seconds). Note: the size cannot be changed after the context is initialized, which occurs shortly after creation via a brief timeout.
 
 <a name="serverDelay" href="#wiki-serverDelay">#</a> context.**serverDelay**([*delay*])
 
-Get or set the context server-side delay in milliseconds.
+Get or set the context server-side delay in milliseconds. If *delay* is specified, sets the new context server delay and returns the context; if *delay* is not specified, returns the current server delay. The server delay defaults to four seconds (4e3). The server delay is the amount of time the context waits for the server to compute or collect metrics. This delay may result from clock skew (either between the client and server, or between the server and the hosts generating metrics) or from delays collecting metrics from various hosts.
 
 <a name="clientDelay" href="#wiki-clientDelay">#</a> context.**clientDelay**([*delay*])
 
-Get or set the context client-side delay in milliseconds.
+Get or set the context client-side delay in milliseconds. If *delay* is specified, sets the new context client delay and returns the context; if *delay* is not specified, returns the current client delay. The client delay defaults to one second (1e3). The client delay is the amount of additional time the context waits to fetch metrics from the server. The client and server delay combined represent the age of the most recent displayed metric. The client delay exists so that the charts can be redrawn concurrently, rather than redrawing each chart as the associated metric arrives; this reduces the distracting effect of many charts updating simultaneously. Note: the client delay need only consider the expected delay when incrementally fetching the next metric value, not the (typically much more expensive) initial load.
 
 <a name="on" href="#wiki-on">#</a> context.**on**(*type*[, *listener*])
 
