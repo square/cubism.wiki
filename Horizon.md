@@ -62,7 +62,13 @@ d3.select("body").selectAll(".horizon")
 
 <a name="mode" href="#wiki-mode">#</a> horizon.**mode**([*mode*])
 
-Get or set the horizon mode ("offset" or "mirror").
+Get or set the horizon mode, which controls how negative values are displayed. If *mode* is specified, sets the mode and returns the horizon chart. If *mode* is not specified, returns the current mode. Defaults to "offset". The following modes are supported, as illustrated in this diagram:
+
+![horizon modes](http://vis.berkeley.edu/papers/horizon/construction.png)
+
+* **offset** mode offsets negative values, so they descend from the top edge of the chart.
+
+* **mirror** mode inverts negative values, equivalent to taking the absolute value.
 
 <a name="height" href="#wiki-height">#</a> horizon.**height**([*height*])
 
