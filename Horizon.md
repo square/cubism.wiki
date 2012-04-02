@@ -30,7 +30,7 @@ d3.select("body").selectAll(".horizon")
     .call(horizon);
 ```
 
-Equivalently, you could use `cube.metric` as the metric accessor function, and simplify the definition of the metrics as an array of strings:
+Equivalently, you could use `cube.metric` as the [metric accessor](#wiki-metric), and simplify the definition of the metrics as an array of strings:
 
 ```js
 var horizon = context.horizon()
