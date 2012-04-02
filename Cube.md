@@ -9,7 +9,7 @@ var context = cubism.context(), // a default context
 
 <a name="metric" href="#wiki-metric">#</a> cube.**metric**(*expression*)
 
-Creates a new [metric](Metric) for the given Cube *expression*. For example, if you were using Cube to collect "request" events, you could monitor the number of requests per second by saying:
+Creates a new [metric](Metric) for the given Cube *expression*. For example, if you were using Cube to collect "request" events, you could query the number of request events by saying:
 
 ```js
 var requests = cube.metric("sum(request)");
