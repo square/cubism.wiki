@@ -48,7 +48,9 @@ var metrics = [
 ];
 ```
 
-Lastly, by binding the metrics to a selection, you can create a horizon chart per metric:
+<a name="_horizon" href="#wiki-_horizon">#</a> **horizon**(*selection*)
+
+Apply the horizon chart to a [D3 selection](/mbostock/d3/wiki/Selections). By binding the metrics to a selection, you can create a horizon chart per metric:
 
 ```js
 d3.select("body").selectAll(".horizon")
@@ -57,10 +59,6 @@ d3.select("body").selectAll(".horizon")
     .attr("class", "horizon")
     .call(horizon);
 ```
-
-<a name="_horizon" href="#wiki-_horizon">#</a> **horizon**(*selection*)
-
-Apply the horizon chart to a [D3 selection](/mbostock/d3/wiki/Selections).
 
 <a name="mode" href="#wiki-mode">#</a> horizon.**mode**([*mode*])
 
