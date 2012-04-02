@@ -2,12 +2,12 @@
 
 Everything in Cubism is scoped under the `cubism` namespace. To get started, see [cubism.context](Cubism#wiki-context).
 
-## cubism
+## [cubism](Cubism)
 
 * [cubism.context](Cubism#wiki-context) - create a new context.
 * [cubism.version](Cubism#wiki-version) - determine the current semantic version number.
 
-## context
+## [context](Context)
 
 * [context.step](Context#wiki-step) - get or set the context step in milliseconds.
 * [context.size](Context#wiki-size) - get or set the context size in number of values.
@@ -20,17 +20,17 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.horizon](Context#wiki-horizon) - create a horizon chart.
 * [context.comparison](Context#wiki-comparison) - create a comparison chart.
 
-## graphite
+## [graphite](Graphite)
 
 * [graphite.metric](Graphite#wiki-metric) - create a Graphite metric.
 * [graphite.toString](Graphite#wiki-toString) - get the Graphite host URL.
 
-## cube
+## [cube](Cube)
 
 * [cube.metric](Cube#wiki-metric) - create a Cube metric.
 * [cube.toString](Cube#wiki-toString) - get the Cube host URL.
 
-## metric
+## [metric](Metric)
 
 * [metric.valueAt](Metric#wiki-valueAt) - get the value of the metric at the given index.
 * [metric.extent](Metric#wiki-extent) - get the minimum and maximum metric value.
@@ -43,7 +43,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [metric.context](Metric#wiki-context) - get the metric's parent context.
 * [metric.toString](Metric#wiki-toString) - get the metric's associated expression, if any.
 
-## horizon
+## [horizon](Horizon)
 
 * [horizon](Horizon#wiki-_horizon) - apply the horizon chart to a D3 selection.
 * [horizon.mode](Horizon#wiki-mode) - get or set the horizon mode ("offset" or "mirror").
@@ -54,7 +54,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [horizon.format](Horizon#wiki-format) - get or set the chart's value format function.
 * [horizon.colors](Horizon#wiki-colors) - get or set the horizon layer colors.
 
-## comparison
+## [comparison](Comparison)
 
 * [comparison](comparison#wiki-_comparison) - apply the comparison chart to a D3 selection.
 * [comparison.height](comparison#wiki-height) - get or set the chart height in pixels.
