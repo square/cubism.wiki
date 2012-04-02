@@ -7,7 +7,7 @@ var context = cubism.context(), // a default context
     horizon = context.horizon(); // a default horizon chart
 ```
 
-Next you'll need an array of metrics to visualize, which typically requires a source, such as [Cube](Cube):
+Next you'll need an array of metrics to visualize, which typically requires one or more source, such as [Graphite](Graphite) or [Cube](Cube):
 
 ```js
 var cube = context.cube("http://cube.example.com");
