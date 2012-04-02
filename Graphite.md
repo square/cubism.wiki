@@ -1,19 +1,15 @@
 > [API Reference](API-Reference)
 
-A source for [Graphite](http://graphite.wikidot.com/) metrics; see the [Graphite documentation](http://readthedocs.org/docs/graphite/en/latest/) for more details.
-
-To create a Graphite source, you need a [context](Context). Then, use [context.graphite](Context#wiki-graphite) to specify the  URL of the Graphite server. For example:
+A source for [Graphite](http://graphite.wikidot.com/) metrics. To create a Graphite source, first create a [context](Context). Then, use [context.graphite](Context#wiki-graphite) to specify the URL of the Graphite server. For example:
 
 ```js
 var context = cubism.context(), // a default context
     graphite = context.graphite("http://graphite.example.com");
 ```
 
-Given a source, you can create [metrics](Metric) and visualize them!
-
 <a name="metric" href="#wiki-metric">#</a> graphite.**metric**(*expression*)
 
-Creates a new metric with the given Graphite expression. For example, if you were using Graphite with [Collectd](http://collectd.org/) to monitor [CPU utilization](http://collectd.org/wiki/index.php/Plugin:CPU) for the machine "foo", you might say:
+Creates a new [metric](Metric) for the given Graphite *expression*. For example, if you were using Graphite in conjunction with [Collectd](http://collectd.org/)'s [CPU plugin](http://collectd.org/wiki/index.php/Plugin:CPU), you could monitor the PCU utilization of the machine "foo" by saying:
 
 ```js
 var foo = graphite.metric("sumSeries(nonNegativeDerivative(exclude(foo.cpu.*.*,'idle')))");
