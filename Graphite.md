@@ -19,4 +19,4 @@ For more information on metric expressions, see Graphite's documentation on the 
 
 <a name="toString" href="#wiki-toString">#</a> graphite.**toString**()
 
-Returns the URL of the graphite server; the first argument to the [constructor](#wiki-graphite).
+Returns the URL of the Graphite server; the first argument to the [constructor](#wiki-graphite).
