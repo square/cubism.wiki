@@ -1,6 +1,6 @@
 > [API Reference](API-Reference)
 
-A source for [Graphite](http://graphite.wikidot.com/) metrics. To create a Graphite source, first create a [context](Context). Then, use [context.graphite](Context#wiki-graphite) to specify the URL of the Graphite server. For example:
+A source for [Graphite](http://graphite.wikidot.com/) metrics. To create a source, first create a [context](Context). Then, use [context.graphite](Context#wiki-graphite) to specify the URL of the Graphite server. For example:
 
 ```js
 var context = cubism.context(), // a default context
