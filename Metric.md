@@ -18,19 +18,19 @@ Returns the minimum and maximum metric value as a two-element array, [min, max].
 
 <a name="add" href="#wiki-add">#</a> metric.**add**(*operand*)
 
-Derive a new metric by adding this metric to another metric or constant. If *operand* is a metric, returns a new metric that represents this metric plus *operand*. Otherwise, *operand* is implicitly converted to a numeric constant using [context.constant](Context#wiki-constant).
+Derive a new metric by adding this metric to another metric or constant. If *operand* is a metric, returns a new metric that represents this metric plus *operand*. Otherwise, *operand* is implicitly converted to a [constant](Context#wiki-constant).
 
 <a name="subtract" href="#wiki-subtract">#</a> metric.**subtract**(*operand*)
 
-Derive a new metric by subtracting another metric or constant from this metric. If *operand* is a metric, returns a new metric that represents this metric minus *operand*. Otherwise, *operand* is implicitly converted to a numeric constant using [context.constant](Context#wiki-constant).
+Derive a new metric by subtracting another metric or constant from this metric. If *operand* is a metric, returns a new metric that represents this metric minus *operand*. Otherwise, *operand* is implicitly converted to a [constant](Context#wiki-constant).
 
 <a name="multiply" href="#wiki-multiply">#</a> metric.**multiply**(*operand*)
 
-Derive a new metric by multiplying this metric by another metric or constant. If *operand* is a metric, returns a new metric that represents this metric times *operand*. Otherwise, *operand* is implicitly converted to a numeric constant using [context.constant](Context#wiki-constant).
+Derive a new metric by multiplying this metric by another metric or constant. If *operand* is a metric, returns a new metric that represents this metric times *operand*. Otherwise, *operand* is implicitly converted to a [constant](Context#wiki-constant).
 
 <a name="divide" href="#wiki-divide">#</a> metric.**divide**(*operand*)
 
-Derive a new metric by dividing this metric by another metric or constant. If *operand* is a metric, returns a new metric that represents this metric divided by *operand*. Otherwise, *operand* is implicitly converted to a numeric constant using [context.constant](Context#wiki-constant).
+Derive a new metric by dividing this metric by another metric or constant. If *operand* is a metric, returns a new metric that represents this metric divided by *operand*. Otherwise, *operand* is implicitly converted to a [constant](Context#wiki-constant).
 
 <a name="shift" href="#wiki-shift">#</a> metric.**shift**(*offset*)
 
