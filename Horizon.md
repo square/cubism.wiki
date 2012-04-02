@@ -44,7 +44,7 @@ var metrics = [
 ];
 ```
 
-You could also go one step further and use an array of languages:
+Or you could go one step further and use an array of languages:
 
 ```js
 var horizon = context.horizon()
