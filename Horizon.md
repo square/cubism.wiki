@@ -1,6 +1,14 @@
 > [API Reference](API-Reference)
 
-A [horizon chart](http://vis.berkeley.edu/papers/horizon/).
+A [horizon chart](http://vis.berkeley.edu/papers/horizon/). To create a horizon chart, first create a [context](Context). For example:
+
+```js
+var context = cubism.context(); // a default context
+
+var horizon = context.horizon()
+    .metric(function(d) { return d.metric; })
+    .title(function(d) { return d.title; });
+```
 
 <a name="_horizon" href="#wiki-_horizon">#</a> **horizon**(*selection*)
 
