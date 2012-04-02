@@ -35,10 +35,6 @@ Get or set the context server-side delay in milliseconds. If *delay* is specifie
 
 Get or set the context client-side delay in milliseconds. If *delay* is specified, sets the new context client delay and returns the context; if *delay* is not specified, returns the current client delay. The client delay defaults to one second (1e3). The client delay is the amount of additional time the context waits to fetch metrics from the server. The client and server delay combined represent the age of the most recent displayed metric. The client delay exists so that the charts can be redrawn concurrently, rather than redrawing each chart as the associated metric arrives; this reduces the distracting effect of many charts updating simultaneously. Note: the client delay need only consider the expected delay when incrementally fetching the next metric value, not the (typically much more expensive) initial load.
 
-<a name="on" href="#wiki-on">#</a> context.**on**(*type*[, *listener*])
-
-Add, get or remove a listener for "beforechange" or "change" events.
-
 <a name="graphite" href="#wiki-graphite">#</a> context.**graphite**(*url*)
 
 Create a source for [Graphite metrics](Graphite).
@@ -58,3 +54,13 @@ Create a [horizon chart](Horizon).
 <a name="comparison" href="#wiki-comparison">#</a> context.**comparison**()
 
 Create a [comparison chart](Comparison).
+
+<a name="on" href="#wiki-on">#</a> context.**on**(*type*[, *listener*])
+
+Add, get or remove a listener for "beforechange" or "change" events. This method is typically used only by other Cubism components, but can be used if you want to perform other actions concurrently when new metrics are displayed (such as custom visualizations). Two types of events are supported:
+
+* **change** events are dispatched at the time new metrics should be displayed. This event is used, for example, by charts to render the new values. Listeners are passed two arguments: the *start* time (a Date, inclusive) and the *stop* time (a Date, exclusive). The `this` context of the listener is the context. Note that the *stop* time will be slightly before the current time (now) based on the [server delay](#wiki-serverDelay) plus the [client delay](#wiki-clientDelay). For example, if the combined delay is five seconds, and the step interval is ten seconds, then change events will be dispatched at :05 seconds past the minute, :15 seconds, :25 seconds, etc.
+
+* **beforechange** events are dispatched shortly before change events, typically to prefetch new metric values. Listeners are passed two arguments: the *start* time (a Date, inclusive) and the *stop* time (a Date, exclusive). The `this` context of the listener is the context. Note that the *stop* time will be slightly before the current time (now) based on the [server delay](#wiki-serverDelay). For example, if the server delay is four seconds, and the step interval is ten seconds, then beforechange events will be dispatched at :04 seconds past the minute, :14 seconds, :24 seconds, etc.
+
+This method follows the same API as D3's [dispatch.on](/mbostock/d3/wiki/Internals#wiki-dispatch_on). If *listener* is specified and non-null, sets the callback function for events of the specified *type* and returns the context; any existing listener for the same *type* will be replaced. If *listener* is specified and null, clears the callback function for events of the specified *type* (if any) and returns the context. If *listener* is not specified, returns the current callback function, if any. The *type* can be further qualified with a namespace so that multiple listeners can receive the same events; for example, you might use "beforechange.foo" and "beforechange.bar" to register two listeners for beforechange events.
