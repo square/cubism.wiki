@@ -66,7 +66,7 @@ Get or set the horizon mode, which controls how negative values are displayed. I
 
 ![horizon modes](http://vis.berkeley.edu/papers/horizon/construction.png)
 
-* **offset** mode offsets negative values, so they descend from the top edge of the chart.
+* **offset** mode translates negative values up, so they descend from the top edge of the chart.
 
 * **mirror** mode inverts negative values, equivalent to taking the absolute value.
 
