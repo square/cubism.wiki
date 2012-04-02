@@ -8,14 +8,6 @@ var context = cubism.context(), // a default context
     requests = cube.metric("sum(request)"); // count request events
 ```
 
-<a name="valueAt" href="#wiki-valueAt">#</a> metric.**valueAt**(*index*)
-
-Returns the value of the metric at the given *index*.
-
-<a name="extent" href="#wiki-extent">#</a> metric.**extent**()
-
-Returns the minimum and maximum metric value as a two-element array, [min, max].
-
 <a name="add" href="#wiki-add">#</a> metric.**add**(*operand*)
 
 Derive a new metric by adding this metric to another metric or constant. If *operand* is a metric, returns a new metric that represents this metric plus *operand*. Otherwise, *operand* is implicitly converted to a [constant](Context#wiki-constant).
@@ -49,6 +41,14 @@ var requestsThisWeek = cube.metric("sum(request)"),
     requestsLastWeek = requestsThisWeek.shift(-7 * 24 * 60 * 60 * 1000),
     changeInRequests = requestsThisWeek.subtract(requestsLastWeek);
 ```
+
+<a name="valueAt" href="#wiki-valueAt">#</a> metric.**valueAt**(*index*)
+
+Returns the value of the metric at the given *index*. This method is typically used only by Cubism's chart components to visualize the fetch values. The *index* is a nonnegative integer ranging from 0, indicating the context's start time (the first argument from the context's change event, inclusive), to [size](Context#wiki-size) - 1, indicate the context's stop time (the second argument, exclusive).
+
+<a name="extent" href="#wiki-extent">#</a> metric.**extent**()
+
+Returns the minimum and maximum metric value as a two-element array, [min, max]. This method is typically used only by Cubism's chart components to visualize the fetch values. If metric data is unavailable, returns [-Infinity, Infinity].
 
 <a name="on" href="#wiki-on">#</a> metric.**on**(*type*[, *listener*])
 
