@@ -72,24 +72,24 @@ Get or set the horizon mode, which controls how negative values are displayed. I
 
 <a name="height" href="#wiki-height">#</a> horizon.**height**([*pixels*])
 
-Get or set the chart height in pixels. If *height* is specified, sets the chart height to the specified value in *pixels*. If *height* is not specified, returns the current height, which defaults to 40 pixels.
+Get or set the chart height in pixels. If *height* is specified, sets the chart height to the specified value in *pixels* and returns the horizon chart. If *height* is not specified, returns the current height, which defaults to 40 pixels.
 
 <a name="metric" href="#wiki-metric">#</a> horizon.**metric**([*metric*])
 
-Get or set the chart metric accessor. If *metric* is specified, sets the chart metric accessor. The *metric* may be specified either as a single [metric](Metric), or as a function that returns a metric. If *metric* is not specified, returns the current metric accessor, which defaults to the identity function. When the metric is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`).
+Get or set the chart metric accessor. If *metric* is specified, sets the chart metric accessor and returns the horizon chart. The *metric* may be specified either as a single [metric](Metric), or as a function that returns a metric. If *metric* is not specified, returns the current metric accessor, which defaults to the identity function (so that you can bind the selection to an array of metrics, as demonstrated above). When the metric is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`).
 
 <a name="extent" href="#wiki-extent">#</a> horizon.**extent**([*extent*])
 
-Get or set the chart extent (if not automatic). If *extent* is specified, sets the chart extent accessor. The *extent* may be specified either as an array of two numbers, or as a function that returns such an array. If *extent* is not specified, returns the current extent accessor, which defaults to null. When the extent is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`). If the extent is null, it will be computed automatically via [metric.extent](Metric#wiki-extent).
+Get or set the chart extent (if not automatic). If *extent* is specified, sets the chart extent accessor and returns the horizon chart. The *extent* may be specified either as an array of two numbers, or as a function that returns such an array. If *extent* is not specified, returns the current extent accessor, which defaults to null. When the extent is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`). If the extent is null, it will be computed automatically via [metric.extent](Metric#wiki-extent).
 
 <a name="title" href="#wiki-title">#</a> horizon.**title**([*title*])
 
-Get or set the chart title.
+Get or set the chart title. If *title* is specified, sets the chart title accessor and returns the horizon chart. The *title* may be specified either as a string, or as a function that returns a string. If *title* is not specified, returns the current title accessor, which defaults to the identity function. When the title is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`). If the title is null, no title will be displayed.
 
 <a name="format" href="#wiki-format">#</a> horizon.**format**([*format*])
 
-Get or set the chart's value format function.
+Get or set the chart's value format function. If *format* is specified, sets the chart value formatter and returns the horizon chart. If *format* is not specified, returns the current formatter, which defaults to `d3.format(".2s")`; see [d3.format](/mbostock/d3/wiki/Formatting#wiki-d3_format) for details.
 
 <a name="colors" href="#wiki-colors">#</a> horizon.**colors**([*colors*])
 
-Get or set the horizon layer colors.
+Get or set the horizon layer colors. If *colors* is specified, sets the horizon layer colors to the specified array of *colors* and returns the horizon chart. If *colors* is not specified, returns the current array of colors, which defaults to <font color="#08519c">#08519c</font> <font color="#3182bd">#3182bd</font> <font color="#6baed6">#6baed6</font> <font color="#bdd7e7">#bdd7e7</font> <font color="#bae4b3">#bae4b3</font> <font color="#74c476">#74c476</font> <font color="#31a354">#31a354</font> <font color="#006d2c">#006d2c</font>.
