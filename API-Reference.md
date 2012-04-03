@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [API Reference](API-Reference)
+> [Wiki](Home) ▸ **API Reference**
 
 Everything in Cubism is scoped under the `cubism` namespace. To get started, see [cubism.context](Cubism#wiki-context).
 
