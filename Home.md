@@ -1,4 +1,4 @@
-> [Wiki](Home)
+> **Wiki**
 
 ## Documentation
 
