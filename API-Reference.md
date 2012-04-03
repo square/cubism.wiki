@@ -19,6 +19,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.constant](Context#wiki-constant) - create a constant-value metric.
 * [context.horizon](Context#wiki-horizon) - create a horizon chart.
 * [context.comparison](Context#wiki-comparison) - create a comparison chart.
+* [context.axis](Context#wiki-axis) - create an axis.
 
 ## [graphite](Graphite)
 
@@ -56,15 +57,25 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 
 ## [comparison](Comparison)
 
-* [comparison](comparison#wiki-_comparison) - apply the comparison chart to a D3 selection.
-* [comparison.height](comparison#wiki-height) - get or set the chart height in pixels.
-* [comparison.primary](comparison#wiki-primary) - get or set the primary metric.
-* [comparison.secondary](comparison#wiki-secondary) - get or set the comparison metric.
-* [comparison.extent](comparison#wiki-extent) - get or set the chart extent (if not automatic).
-* [comparison.title](comparison#wiki-title) - get or set the chart title.
-* [comparison.formatPrimary](comparison#wiki-formatPrimary) - get or set the primary value format function.
-* [comparison.formatChange](comparison#wiki-formatChange) - get or set the percentage change format function.
-* [comparison.colors](comparison#wiki-colors) - get or set the comparison colors (positive and negative).
-* [comparison.stroke](comparison#wiki-stroke) - get or set the primary metric's stroke color.
-* [comparison.strokeWidth](comparison#wiki-strokeWidth) - get or set the primary metric's stroke width.
-* [comparison.fill](comparison#wiki-fill) - get or set the primary metric's fill color.
+* [comparison](Comparison#wiki-_comparison) - apply the comparison chart to a D3 selection.
+* [comparison.height](Comparison#wiki-height) - get or set the chart height in pixels.
+* [comparison.primary](Comparison#wiki-primary) - get or set the primary metric.
+* [comparison.secondary](Comparison#wiki-secondary) - get or set the comparison metric.
+* [comparison.extent](Comparison#wiki-extent) - get or set the chart extent (if not automatic).
+* [comparison.title](Comparison#wiki-title) - get or set the chart title.
+* [comparison.formatPrimary](Comparison#wiki-formatPrimary) - get or set the primary value format function.
+* [comparison.formatChange](Comparison#wiki-formatChange) - get or set the percentage change format function.
+* [comparison.colors](Comparison#wiki-colors) - get or set the comparison colors (positive and negative).
+* [comparison.stroke](Comparison#wiki-stroke) - get or set the primary metric's stroke color.
+* [comparison.strokeWidth](Comparison#wiki-strokeWidth) - get or set the primary metric's stroke width.
+* [comparison.fill](Comparison#wiki-fill) - get or set the primary metric's fill color.
+
+## [axis](Axis)
+
+* [axis](Axis#wiki-_axis) - apply an axis generator to a D3 selection.
+* [axis.orient](Axis#wiki-orient) - get or set the axis orientation.
+* [axis.ticks](Axis#wiki-ticks) - control how ticks are generated for the axis.
+* [axis.tickSubdivide](Axis#wiki-tickSubdivide) - optionally subdivide ticks uniformly.
+* [axis.tickSize](Axis#wiki-tickSize) - specify the size of major, minor and end ticks.
+* [axis.tickPadding](Axis#wiki-tickPadding) - specify padding between ticks and tick labels.
+* [axis.tickFormat](Axis#wiki-tickFormat) - override the tick formatting for labels.
