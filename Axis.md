@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [API Reference](API-Reference)
+> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ [Axis](Axis)
 
 A thin wrapper on top of D3’s [d3.svg.axis](/mbostock/d3/wiki/SVG-Axes) component that automatically updates whenever the associated [context changes](Context#wiki-on). To create an axis, first create a [context](Context). For example:
 
