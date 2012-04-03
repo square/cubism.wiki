@@ -1,4 +1,4 @@
-> [API Reference](API-Reference)
+> [Wiki](Home) ▸ [API Reference](API-Reference)
 
 A source for [Graphite](http://graphite.wikidot.com/) metrics. To create a source, first create a [context](Context). Then, use [context.graphite](Context#wiki-graphite) to specify the URL of the Graphite server. For example:
 
