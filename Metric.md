@@ -30,6 +30,12 @@ For example, if the context step interval is five minutes, you can convert a cou
 var requestsPerSecond = cube.metric("sum(request)").divide(5 * 60);
 ```
 
+Or, more generally:
+
+```js
+var requestsPerSecond = cube.metric("sum(request)").divide(context.step() / 1000);
+```
+
 <a name="shift" href="#wiki-shift">#</a> metric.**shift**(*offset*)
 
 Derive a new metric by time-shifting this metric by the specified *offset* in milliseconds. Unless you have a time machine, the *offset* should be negative.
