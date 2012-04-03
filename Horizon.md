@@ -72,7 +72,7 @@ Get or set the horizon mode, which controls how negative values are displayed. I
 
 <a name="height" href="#wiki-height">#</a> horizon.**height**([*pixels*])
 
-Get or set the chart height in pixels. If *height* is specified, sets the chart height to the specified value in *pixels* and returns the horizon chart. If *height* is not specified, returns the current height, which defaults to 40 pixels.
+Get or set the chart height in pixels. If *height* is specified, sets the chart height to the specified value in *pixels* and returns the horizon chart. If *height* is not specified, returns the current height, which defaults to 30 pixels.
 
 <a name="metric" href="#wiki-metric">#</a> horizon.**metric**([*metric*])
 
