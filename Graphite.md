@@ -12,10 +12,20 @@ var context = cubism.context(), // a default context
 Creates a new [metric](Metric) for the given Graphite *expression*. For example, if you were using Graphite in conjunction with [Collectd](http://collectd.org/)'s [CPU plugin](http://collectd.org/wiki/index.php/Plugin:CPU), you could monitor the CPU utilization of the machine "foo" by saying:
 
 ```js
-var foo = graphite.metric("sumSeries(nonNegativeDerivative(exclude(foo.cpu.*.*,'idle')))");
+var foo = graphite.metric("sumSeries(nonNegativeDerivative(exclude(hosts.foo.cpu.*.*,'idle')))");
 ```
 
 For more information on metric expressions, see Graphite's documentation on the [target parameter](http://readthedocs.org/docs/graphite/en/latest/url-api.html#target).
+
+<a name="find" href="#wiki-find">#</a> graphite.**find**(*pattern*, *callback*)
+
+Queries the Graphite server to look for metrics that match the specified *pattern*, invoking the specified *callback* when the results are available. The *callback* is passed two arguments: an *error*, if any, and an array of string *results*. For example, to see which hosts have CPU metrics available, you might say:
+
+```js
+graphite.find("hosts.*.cpu.0.user", function(error, results) {
+  console.log(results); // ["hosts.foo.cpu.0.user", "hosts.bar.cpu.0.user", …]
+});
+```
 
 <a name="toString" href="#wiki-toString">#</a> graphite.**toString**()
 
