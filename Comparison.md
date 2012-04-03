@@ -29,7 +29,7 @@ d3.select("body").selectAll(".comparison")
 
 <a name="height" href="#wiki-height">#</a> comparison.**height**([*height*])
 
-Get or set the chart height in pixels. If *height* is specified, sets the chart height to the specified value in *pixels* and returns the comparison chart. If *height* is not specified, returns the current height, which defaults to 40 pixels.
+Get or set the chart height in pixels. If *height* is specified, sets the chart height to the specified value in *pixels* and returns the comparison chart. If *height* is not specified, returns the current height, which defaults to 120 pixels.
 
 <a name="primary" href="#wiki-primary">#</a> comparison.**primary**([*metric*])
 
