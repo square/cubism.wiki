@@ -23,7 +23,7 @@ Queries the Graphite server to look for metrics that match the specified *patter
 
 ```js
 graphite.find("hosts.*.cpu.0.user", function(error, results) {
-  console.log(results); // ["hosts.foo.cpu.0.user", "hosts.bar.cpu.0.user", …]
+  console.log(results); // ["hosts.foo.cpu.0.user", "hosts.bar.cpu.0.user", etc.]
 });
 ```
 
