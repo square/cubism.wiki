@@ -24,6 +24,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 ## [graphite](Graphite)
 
 * [graphite.metric](Graphite#wiki-metric) - create a Graphite metric.
+* [graphite.find](Graphite#wiki-find) - query the Graphite server to find metrics.
 * [graphite.toString](Graphite#wiki-toString) - get the Graphite host URL.
 
 ## [cube](Cube)
