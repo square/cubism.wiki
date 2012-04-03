@@ -21,6 +21,25 @@ d3.select("body").append("svg")
     .call(axis);
 ```
 
+If you want to customize the display of the axis further, you can post-process the axis display by selecting and modifying elements after the context’s change event. For example, to use left-aligned tick labels:
+
+```js
+d3.select("body").append("svg")
+    .attr("class", "axis")
+    .attr("width", 1920)
+    .attr("height", 1080)
+    .call(axis)
+    .call(function(svg) {
+      context.on("change.axis", function() {
+        svg.selectAll("text")
+            .attr("x", 10)
+            .attr("y", 10)
+            .attr("dy", ".71em")
+            .attr("text-anchor", "start");
+      });
+    });
+```
+
 <a name="orient" href="#wiki-orient">#</a> axis.**orient**([*orientation*])
 
 Get or set the axis orientation. If *orientation* is specified, sets the axis *orientation* and returns the axis. If *orientation* is not specified, returns the current orientation, which defaults to "bottom". Valid values are "top", "bottom", "left" and "right". For a vertical axis, specify "left" or "right"; for a horizontal axis, specify "top" or "bottom".
