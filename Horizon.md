@@ -1,4 +1,4 @@
-> [API Reference](API-Reference)
+> [Wiki](Home) ▸ [API Reference](API-Reference)
 
 A [horizon chart](http://vis.berkeley.edu/papers/horizon/). To create a horizon chart, first create a [context](Context). For example:
 
