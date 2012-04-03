@@ -1,4 +1,4 @@
-> [API Reference](API-Reference)
+> [Wiki](Home) ▸ [API Reference](API-Reference)
 
 A comparison chart, showing a primary metric in the context of a secondary metric. To create a comparison chart, first create a [context](Context). For example:
 
