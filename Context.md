@@ -45,7 +45,7 @@ Create a source for [Cube metrics](Cube).
 
 <a name="constant" href="#wiki-constant">#</a> context.**constant**(*value*)
 
-Create a constant-value [metric](Metric).
+Create a constant-value [metric](Metric). The specified *value* is coerced to a number.
 
 <a name="horizon" href="#wiki-horizon">#</a> context.**horizon**()
 
