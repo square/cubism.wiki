@@ -55,6 +55,10 @@ Create a [horizon chart](Horizon).
 
 Create a [comparison chart](Comparison).
 
+<a name="axis" href="#wiki-axis">#</a> context.**axis**()
+
+Create an [axis](Axis).
+
 <a name="on" href="#wiki-on">#</a> context.**on**(*type*[, *listener*])
 
 Add, get or remove a listener for "beforechange" or "change" events. This method is typically used only by other Cubism components, but can be used if you want to perform other actions concurrently when new metrics are displayed (such as custom visualizations). Two types of events are supported:
