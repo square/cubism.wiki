@@ -21,6 +21,19 @@ d3.select("body").append("svg")
     .call(axis);
 ```
 
+To add 20px of padding on both sides, you might say:
+
+```js
+d3.select("body").append("svg")
+    .attr("class", "axis")
+    .attr("width", 1480)
+    .attr("height", 30)
+    .style("margin-left", "-20px")
+  .append("g")
+    .attr("transform", "translate(20,30)")
+    .call(axis);
+```
+
 If you want to customize the display of the axis further, you can post-process the axis display by selecting and modifying elements after the context’s change event. For example, to use left-aligned tick labels:
 
 ```js
