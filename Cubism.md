@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ [Cubism](Cubism)
+> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ **Cubism**
 
 The Cubism namespace.
 
