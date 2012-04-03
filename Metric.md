@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [API Reference](API-Reference)
+> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ [Metric](Metric)
 
 A metric; a mechanism for fetching time-series data. To create a metric, you need a context and a source, such as [Cube](Cube) or [Graphite](Graphite). For example:
 
