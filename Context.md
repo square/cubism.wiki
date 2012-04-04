@@ -59,6 +59,10 @@ Create a [comparison chart](Comparison).
 
 Create an [axis](Axis).
 
+<a name="scale" href="#wiki-scale">#</a> context.**scale**
+
+The context's *x*-scale; a [d3.time.scale](/mbostock/d3/wiki/Time-Scales). The domain of the scale is updated automatically immediately before a "change" event is dispatched. The range is likewise set automatically based on the context [size](#wiki-size).
+
 <a name="on" href="#wiki-on">#</a> context.**on**(*type*[, *listener*])
 
 Add, get or remove a listener for "beforechange" or "change" events. This method is typically used only by other Cubism components, but can be used if you want to perform other actions concurrently when new metrics are displayed (such as custom visualizations). Two types of events are supported:
