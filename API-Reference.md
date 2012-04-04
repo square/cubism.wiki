@@ -51,6 +51,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [horizon.mode](Horizon#wiki-mode) - get or set the horizon mode ("offset" or "mirror").
 * [horizon.height](Horizon#wiki-height) - get or set the chart height in pixels.
 * [horizon.metric](Horizon#wiki-metric) - get or set the chart metric.
+* [horizon.scale](Horizon#wiki-scale) - get or set the y-scale.
 * [horizon.extent](Horizon#wiki-extent) - get or set the chart extent (if not automatic).
 * [horizon.title](Horizon#wiki-title) - get or set the chart title.
 * [horizon.format](Horizon#wiki-format) - get or set the chart's value format function.
@@ -62,6 +63,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [comparison.height](Comparison#wiki-height) - get or set the chart height in pixels.
 * [comparison.primary](Comparison#wiki-primary) - get or set the primary metric.
 * [comparison.secondary](Comparison#wiki-secondary) - get or set the comparison metric.
+* [comparison.scale](Comparison#wiki-scale) - get or set the y-scale.
 * [comparison.extent](Comparison#wiki-extent) - get or set the chart extent (if not automatic).
 * [comparison.title](Comparison#wiki-title) - get or set the chart title.
 * [comparison.formatPrimary](Comparison#wiki-formatPrimary) - get or set the primary value format function.
