@@ -22,8 +22,8 @@ For more information on metric expressions, see Graphite's documentation on the 
 Queries the Graphite server to look for metrics that match the specified *pattern*, invoking the specified *callback* when the results are available. The *callback* is passed two arguments: an *error*, if any, and an array of string *results*. For example, to see which hosts have CPU metrics available, you might say:
 
 ```js
-graphite.find("hosts.*.cpu.0.user", function(error, results) {
-  console.log(results); // ["hosts.foo.cpu.0.user", "hosts.bar.cpu.0.user", etc.]
+graphite.find("hosts.*.cpu.0", function(error, results) {
+  console.log(results); // ["hosts.foo.cpu.0.", "hosts.bar.cpu.0.", etc.]
 });
 ```
 
