@@ -39,6 +39,10 @@ Get or set the primary chart metric. If *metric* is specified, sets the primary 
 
 Get or set the secondary chart metric. If *metric* is specified, sets the secondary metric accessor and returns the chart. The *metric* may be specified either as a single [metric](Metric), or as a function that returns a metric. If *metric* is not specified, returns the current secondary metric accessor, which defaults to `function(d) { return d[1]; }` (so that you can bind the selection to a two-dimensional array of metrics, as demonstrated above). When the metric is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`).
 
+<a name="scale" href="#wiki-scale">#</a> comparison.**scale**([*scale*])
+
+Get or set the chart *y*-scale. If *scale* is specified, sets the chart *y*-scale to the specified value and returns the chart. If *scale* is not specified, returns the current *y*-scale which defaults to a [linear scale](/mbostock/d3/wiki/Quantitative-Scales#wiki-linear) with [rounding](/mbostock/d3/wiki/Quantitative-Scales#wiki-linear_rangeRound). For example, this method can be used to apply a [square-root](/mbostock/d3/wiki/Quantitative-Scales#wiki-sqrt) transform.
+
 <a name="extent" href="#wiki-extent">#</a> comparison.**extent**([*extent*])
 
 Get or set the chart extent (if not automatic). If *extent* is specified, sets the chart extent accessor and returns the chart. The *extent* may be specified either as an array of two numbers, or as a function that returns such an array. If *extent* is not specified, returns the current extent accessor, which defaults to null. When the extent is specified as an accessor function, it is invoked for each element in the selection, being passed the bound data (`d`) and index (`i`). If the extent is null, it will be computed automatically via [metric.extent](Metric#wiki-extent) for the primary metric.
