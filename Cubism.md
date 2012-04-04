@@ -15,6 +15,16 @@ var context = cubism.context()
 
 Contexts are required to create sources (so as to talk to [Cube](Cube) or [Graphite](Graphite)), which are in turn required to create [metrics](Metric). Contexts are also required to create charts (such as [horizon charts](Horizon) and [comparison charts](Comparison)). Contexts keep everything in-sync.
 
+<a name="option" href="#wiki-option">#</a> cubism.**option**(*name*[, *value*])
+
+Parses the query string (`location.search`), returning the value of the query parameter with the specified *name*. If no matching parameter is found, then the default *value* is returned; if no default *value* is specified, returns undefined. For example:
+
+```js
+var filter = cubism.option("filter", "hosts.foo*");
+```
+
+Given the query string "?filter=hosts.bar*", the returned value is "hosts.bar*"; however, given no query string, the default value "hosts.foo*" is returned. This method can be used to make configurable dashboards, often in conjunction with [graphite.find](Graphite#wiki-find).
+
 <a name="version" href="#wiki-version">#</a> cubism.**version**
 
 The [semantic version](http://semver.org/), which is a string of the form "X.Y.Z". *X* is the major version number, *Y* is the minor version number, and *Z* is the patch version number.
