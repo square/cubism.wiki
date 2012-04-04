@@ -20,6 +20,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.horizon](Context#wiki-horizon) - create a horizon chart.
 * [context.comparison](Context#wiki-comparison) - create a comparison chart.
 * [context.axis](Context#wiki-axis) - create an axis.
+* [context.scale](Context#wiki-scale) - get the *x*-scale.
 
 ## [graphite](Graphite)
 
