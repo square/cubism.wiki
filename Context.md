@@ -69,7 +69,7 @@ The context's *x*-scale; a [d3.time.scale](/mbostock/d3/wiki/Time-Scales). The d
 
 <a name="on" href="#wiki-on">#</a> context.**on**(*type*[, *listener*])
 
-Add, get or remove a listener for context events. This method is typically used only by other Cubism components, but can be used if you want to perform other actions concurrently when new metrics are displayed (such as custom visualizations). Three types of events are supported:
+Add, get or remove a listener for context events. This method is typically used only by other Cubism components, but can be used if you want to perform other actions concurrently when new metrics are displayed (such as custom visualizations). The following types of events are supported:
 
 * **change** events are dispatched at the time new metrics should be displayed. This event is used, for example, by charts to render the new values. Listeners are passed two arguments: the *start* time (a Date, inclusive) and the *stop* time (a Date, exclusive). The `this` context of the listener is the context. Note that the *stop* time will be slightly before the current time (now) based on the [server delay](#wiki-serverDelay) plus the [client delay](#wiki-clientDelay). For example, if the combined delay is five seconds, and the step interval is ten seconds, then change events will be dispatched at :05 seconds past the minute, :15 seconds, :25 seconds, etc.
 
