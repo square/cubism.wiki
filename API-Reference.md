@@ -21,6 +21,8 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.horizon](Context#wiki-horizon) - create a horizon chart.
 * [context.comparison](Context#wiki-comparison) - create a comparison chart.
 * [context.axis](Context#wiki-axis) - create an axis.
+* [context.rule](Context#wiki-rule) - create a rule.
+* [context.focus](Context#wiki-focus) - focus the specified index (for mousemove interaction).
 * [context.scale](Context#wiki-scale) - get the *x*-scale.
 
 ## [graphite](Graphite)
@@ -84,3 +86,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [axis.tickSize](Axis#wiki-tickSize) - specify the size of major, minor and end ticks.
 * [axis.tickPadding](Axis#wiki-tickPadding) - specify padding between ticks and tick labels.
 * [axis.tickFormat](Axis#wiki-tickFormat) - override the tick formatting for labels.
+
+## [rule](Rule)
+
+* [rule](Rule#wiki-_rule) - apply a rule generator to a D3 selection.
