@@ -4,7 +4,7 @@ A thin vertical line that updates on mousemove. This is typically used to indica
 
 ```js
 var context = cubism.context(), // a default context
-    rule = context.rule(); // a axis
+    rule = context.rule(); // a rule
 ```
 
 <a name="_rule" href="#wiki-_rule">#</a> **rule**(*selection*)
