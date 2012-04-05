@@ -14,7 +14,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.size](Context#wiki-size) - get or set the context size in number of values.
 * [context.serverDelay](Context#wiki-serverDelay) - get or set the context server-side delay in milliseconds.
 * [context.clientDelay](Context#wiki-clientDelay) - get or set the context client-side delay in milliseconds.
-* [context.on](Context#wiki-on) - add, get or remove a listener for "beforechange" or "change" events.
+* [context.on](Context#wiki-on) - add, get or remove a listener for context events.
 * [context.graphite](Context#wiki-graphite) - create a source for Graphite metrics.
 * [context.cube](Context#wiki-cube) - create a source for Cube metrics.
 * [context.constant](Context#wiki-constant) - create a constant-value metric.
