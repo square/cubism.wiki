@@ -86,3 +86,7 @@ context.on("change", function(start, stop) {
   d3.select("#update-time").text("Last updated at " + stop + ".");
 });
 ```
+
+<a name="focus" href="#wiki-focus">#</a> context.**focus**(*index*)
+
+Sets the focus *index* and returns the context. This method also dispatches a "focus" event to all registered listeners. This method is typically called by chart implementations to indicate that the user is interested in a particular time. The *index* should range from 0 (inclusive) to the context size (exclusive), or have the value null indicating that no particular time is focused.
