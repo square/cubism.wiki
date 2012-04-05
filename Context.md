@@ -59,17 +59,23 @@ Create a [comparison chart](Comparison).
 
 Create an [axis](Axis).
 
+<a name="rule" href="#wiki-rule">#</a> context.**rule**()
+
+Create a [rule](Rule).
+
 <a name="scale" href="#wiki-scale">#</a> context.**scale**
 
 The context's *x*-scale; a [d3.time.scale](/mbostock/d3/wiki/Time-Scales). The domain of the scale is updated automatically immediately before a "change" event is dispatched. The range is likewise set automatically based on the context [size](#wiki-size).
 
 <a name="on" href="#wiki-on">#</a> context.**on**(*type*[, *listener*])
 
-Add, get or remove a listener for "beforechange" or "change" events. This method is typically used only by other Cubism components, but can be used if you want to perform other actions concurrently when new metrics are displayed (such as custom visualizations). Two types of events are supported:
+Add, get or remove a listener for "beforechange" or "change" events. This method is typically used only by other Cubism components, but can be used if you want to perform other actions concurrently when new metrics are displayed (such as custom visualizations). Three types of events are supported:
 
 * **change** events are dispatched at the time new metrics should be displayed. This event is used, for example, by charts to render the new values. Listeners are passed two arguments: the *start* time (a Date, inclusive) and the *stop* time (a Date, exclusive). The `this` context of the listener is the context. Note that the *stop* time will be slightly before the current time (now) based on the [server delay](#wiki-serverDelay) plus the [client delay](#wiki-clientDelay). For example, if the combined delay is five seconds, and the step interval is ten seconds, then change events will be dispatched at :05 seconds past the minute, :15 seconds, :25 seconds, etc.
 
 * **beforechange** events are dispatched shortly before change events, typically to prefetch new metric values. Listeners are passed two arguments: the *start* time (a Date, inclusive) and the *stop* time (a Date, exclusive). The `this` context of the listener is the context. Note that the *stop* time will be slightly before the current time (now) based on the [server delay](#wiki-serverDelay). For example, if the server delay is four seconds, and the step interval is ten seconds, then beforechange events will be dispatched at :04 seconds past the minute, :14 seconds, :24 seconds, etc.
+
+* **focus** events are dispatched to coordinate interaction with a particular value. Typically, this event is dispatched in response to a mousemove event on a particular chart. The listener is passed one argument: the focus *index*, which is a value between 0 (inclusive) and the context size (exclusive). A null value indicates that no value should be focused; often this is interpreted as the latest value (size - 1).
 
 This method follows the same API as D3's [dispatch.on](/mbostock/d3/wiki/Internals#wiki-dispatch_on). If *listener* is specified and non-null, sets the callback function for events of the specified *type* and returns the context; any existing listener for the same *type* will be replaced. If *listener* is specified and null, clears the callback function for events of the specified *type* (if any) and returns the context. If *listener* is not specified, returns the current callback function, if any. The *type* can be further qualified with a namespace so that multiple listeners can receive the same events; for example, you might use "beforechange.foo" and "beforechange.bar" to register two listeners for beforechange events.
 
