@@ -90,3 +90,11 @@ context.on("change", function(start, stop) {
 <a name="focus" href="#wiki-focus">#</a> context.**focus**(*index*)
 
 Sets the focus *index* and returns the context. This method also dispatches a "focus" event to all registered listeners. This method is typically called by chart implementations to indicate that the user is interested in a particular time. The *index* should range from 0 (inclusive) to the context size (exclusive), or have the value null indicating that no particular time is focused.
+
+For example, if you wanted to reposition the horizon charts' value labels on focus, you might say:
+
+```js
+context.on("focus", function(i) {
+  d3.selectAll(".value").style("right", i == null ? null : context.size() - i + "px");
+});
+```
