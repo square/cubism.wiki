@@ -1,0 +1,18 @@
+> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ **Rule**
+
+A thin vertical line that updates on mousemove. This is typically used to indicate the context's [focus value](Context#wiki-focus). To create a rule, first create a [context](Context). For example:
+
+```js
+var context = cubism.context(), // a default context
+    rule = context.rule(); // a axis
+```
+
+<a name="_rule" href="#wiki-_rule">#</a> **rule**(*selection*)
+
+Apply the rule to a [D3 selection](/mbostock/d3/wiki/Selections) or [transition](/mbostock/d3/wiki/Transitions) containing one or more SVG element. For example:
+
+```js
+d3.select("body").append("div")
+    .attr("class", "rule")
+    .call(rule);
+```
