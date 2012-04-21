@@ -100,3 +100,11 @@ context.on("focus", function(i) {
   d3.selectAll(".value").style("right", i == null ? null : context.size() - i + "px");
 });
 ```
+
+<a name="stop" href="#wiki-stop">#</a> context.**stop**()
+
+Pause the context, stopping any events from being dispatched. Returns the context. This method can be used to dispose of a context, if it is no longer needed.
+
+<a name="start" href="#wiki-start">#</a> context.**start**()
+
+Resume the context, if it was previously paused. Returns the context.
