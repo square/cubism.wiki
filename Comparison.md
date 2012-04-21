@@ -74,3 +74,15 @@ Get or set the primary metric stroke width, in pixels. If *width* is specified, 
 <a name="fill" href="#wiki-fill">#</a> comparison.**fill**([*fill*])
 
 Get or set the primary metric fill color. If *fill* is specified, sets the fill color and returns the chart. If *fill* is not specified, returns the current fill color, which defaults to rgba(0,0,0,.2) (20% opacity black).
+
+<a name="remove" href="#wiki-remove">#</a> comparison.**remove**(*selection*)
+
+Removes the comparison chart from a [D3 selection](/mbostock/d3/wiki/Selections), and removes any of the chart's associated listeners. This method only removes the contents added by the chart itself; typically, you also want to call [remove](/mbostock/d3/wiki/Selections#wiki-remove) on the selection. For example:
+
+```js
+d3.select(".horizon")
+    .call(comparison.remove)
+    .remove();
+```
+
+Requires that the elements in the selection were previously bound to this chart. 
