@@ -16,3 +16,15 @@ d3.select("body").append("div")
     .attr("class", "rule")
     .call(rule);
 ```
+
+<a name="remove" href="#wiki-remove">#</a> rule.**remove**(*selection*)
+
+Removes the rule from a [D3 selection](/mbostock/d3/wiki/Selections), and removes any associated listeners. This method only removes the contents added by the rule itself; typically, you also want to call [remove](/mbostock/d3/wiki/Selections#wiki-remove) on the selection. For example:
+
+```js
+d3.select(".rule")
+    .call(rule.remove)
+    .remove();
+```
+
+Requires that the elements in the selection were previously bound to this rule. 
