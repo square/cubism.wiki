@@ -91,7 +91,7 @@ Set or get the tick value formatter for labels. If *format* is specified, sets t
 
 See [d3.format](/mbostock/d3/wiki/Formatting#wiki-d3_format) for help creating formatters. For example, `axis.tickFormat(d3.format(",.0f"))` will display integers with comma-grouping for thousands.
 
-<a name="remove" href="#wiki-remove">#</a> horizon.**remove**(*selection*)
+<a name="remove" href="#wiki-remove">#</a> axis.**remove**(*selection*)
 
 Removes the axis from a [D3 selection](/mbostock/d3/wiki/Selections), and removes any associated listeners. This method only removes the contents added by the axis itself; typically, you also want to call [remove](/mbostock/d3/wiki/Selections#wiki-remove) on the selection. For example:
 
