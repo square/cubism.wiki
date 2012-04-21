@@ -97,3 +97,15 @@ Get or set the chart's value format function. If *format* is specified, sets the
 <a name="colors" href="#wiki-colors">#</a> horizon.**colors**([*colors*])
 
 Get or set the horizon layer colors. If *colors* is specified, sets the horizon layer colors to the specified array of *colors* and returns the horizon chart. If *colors* is not specified, returns the current array of colors, which defaults to <font color="#08519c">#08519c</font> <font color="#3182bd">#3182bd</font> <font color="#6baed6">#6baed6</font> <font color="#bdd7e7">#bdd7e7</font> <font color="#bae4b3">#bae4b3</font> <font color="#74c476">#74c476</font> <font color="#31a354">#31a354</font> <font color="#006d2c">#006d2c</font>. The array of colors must have an even number of elements; *color.length / 2* determines the number of bands. The first half of the array lists the colors used for the negative bands, and the second half lists the colors for the positive bands.
+
+<a name="remove" href="#wiki-remove">#</a> horizon.**remove**(*selection*)
+
+Removes the horizon chart from a [D3 selection](/mbostock/d3/wiki/Selections), and removes any of the chart's associated listeners. This method only removes the contents added by the horizon chart itself; typically, you also want to call [remove](/mbostock/d3/wiki/Selections#wiki-remove) on the selection. For example:
+
+```js
+d3.select(".horizon")
+    .call(horizon.remove)
+    .remove();
+```
+
+Requires that the elements in the selection were previously bound to this chart. 
