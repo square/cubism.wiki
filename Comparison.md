@@ -80,7 +80,7 @@ Get or set the primary metric fill color. If *fill* is specified, sets the fill 
 Removes the comparison chart from a [D3 selection](/mbostock/d3/wiki/Selections), and removes any of the chart's associated listeners. This method only removes the contents added by the chart itself; typically, you also want to call [remove](/mbostock/d3/wiki/Selections#wiki-remove) on the selection. For example:
 
 ```js
-d3.select(".horizon")
+d3.select(".comparison")
     .call(comparison.remove)
     .remove();
 ```
