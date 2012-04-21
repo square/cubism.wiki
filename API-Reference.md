@@ -24,6 +24,8 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.rule](Context#wiki-rule) - create a rule.
 * [context.focus](Context#wiki-focus) - focus the specified index (for mousemove interaction).
 * [context.scale](Context#wiki-scale) - get the *x*-scale.
+* [context.stop](Context#wiki-stop) - stop the context, pausing any events.
+* [context.start](Context#wiki-start) - restart the context.
 
 ## [graphite](Graphite)
 
@@ -60,6 +62,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [horizon.title](Horizon#wiki-title) - get or set the chart title.
 * [horizon.format](Horizon#wiki-format) - get or set the chart's value format function.
 * [horizon.colors](Horizon#wiki-colors) - get or set the horizon layer colors.
+* [horizon.remove](Horizon#wiki-remove) - remove the horizon chart from a D3 selection.
 
 ## [comparison](Comparison)
 
@@ -76,6 +79,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [comparison.stroke](Comparison#wiki-stroke) - get or set the primary metric's stroke color.
 * [comparison.strokeWidth](Comparison#wiki-strokeWidth) - get or set the primary metric's stroke width.
 * [comparison.fill](Comparison#wiki-fill) - get or set the primary metric's fill color.
+* [comparison.remove](Comparison#wiki-remove) - remove the chart from a D3 selection.
 
 ## [axis](Axis)
 
@@ -86,7 +90,9 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [axis.tickSize](Axis#wiki-tickSize) - specify the size of major, minor and end ticks.
 * [axis.tickPadding](Axis#wiki-tickPadding) - specify padding between ticks and tick labels.
 * [axis.tickFormat](Axis#wiki-tickFormat) - override the tick formatting for labels.
+* [axis.remove](Axis#wiki-remove) - remove the axis from a D3 selection.
 
 ## [rule](Rule)
 
 * [rule](Rule#wiki-_rule) - apply a rule generator to a D3 selection.
+* [rule.remove](Rule#wiki-remove) - remove the rule from a D3 selection.
