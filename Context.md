@@ -129,3 +129,5 @@ context.metric(function(start, stop, step, callback) {
   callback(null, values);
 });
 ```
+
+For another example, see how the built-in [Cube source](/square/cubism/blob/master/src/cube.js#L7-16) is implemented.
