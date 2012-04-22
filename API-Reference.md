@@ -26,6 +26,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.scale](Context#wiki-scale) - get the *x*-scale.
 * [context.stop](Context#wiki-stop) - stop the context, pausing any events.
 * [context.start](Context#wiki-start) - restart the context.
+* [context.metric](Context#wiki-metric) - define a new metric implementation.
 
 ## [graphite](Graphite)
 
