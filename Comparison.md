@@ -63,19 +63,11 @@ Get or set the chart's change format function. If *format* is specified, sets th
 
 <a name="colors" href="#wiki-colors">#</a> comparison.**colors**([*colors*])
 
-Get or set the comparison colors. If *colors* is specified, sets the negative and positive colors to the specified two-element array of *colors* and returns the chart. If *colors* is not specified, returns the current two-element array of colors, which defaults to <font color="#3182bd">#3182bd</font> <font color="#31a354">#31a354</font>.
-
-<a name="stroke" href="#wiki-stroke">#</a> comparison.**stroke**([*stroke*])
-
-Get or set the primary metric stroke color. If *stroke* is specified, sets the stroke color and returns the chart. If *stroke* is not specified, returns the current stroke color, which defaults to #000000 (opaque black).
+Get or set the comparison colors. If *colors* is specified, sets the negative and positive colors to the specified four-element array of *colors* and returns the chart. If *colors* is not specified, returns the current four-element array of colors, which defaults to <font color="#9ecae1">#9ecae1</font> <font color="#225b84">#225b84</font> <font color="#a1d99b">#a1d99b</font> <font color="#22723a">#22723a</font>. These colors are designed for a light background. For colors against a dark background, try <font color="#3182bd">#3182bd</font> <font color="#add8e6">#add8e6</font> <font color="#31a354">#31a354</font> <font color="#90ee90">#90ee90</font>.
 
 <a name="strokeWidth" href="#wiki-strokeWidth">#</a> comparison.**strokeWidth**([*width*])
 
-Get or set the primary metric stroke width, in pixels. If *width* is specified, sets the stroke width in pixels and returns the chart. If *width* is not specified, returns the current stroke width, which defaults to two pixels. An even value should be used to avoid blurry antialiasing.
-
-<a name="fill" href="#wiki-fill">#</a> comparison.**fill**([*fill*])
-
-Get or set the primary metric fill color. If *fill* is specified, sets the fill color and returns the chart. If *fill* is not specified, returns the current fill color, which defaults to rgba(0,0,0,.2) (20% opacity black).
+Get or set the primary metric stroke width, in pixels. If *width* is specified, sets the stroke width in pixels and returns the chart. If *width* is not specified, returns the current stroke width, which defaults to 1.5 pixels.
 
 <a name="remove" href="#wiki-remove">#</a> comparison.**remove**(*selection*)
 
