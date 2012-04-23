@@ -111,7 +111,7 @@ Resume the context, if it was previously paused. Returns the context.
 
 <a name="metric" href="#wiki-metric">#</a> context.**metric**(*request*[, *name*])
 
-Returns a new metric using the specified *request* function. If a *name* is specified, the returned metric's toString function will return the specified *name*. This method can be used to define a new data source, in case you don't want to use one of the built-in data sources such as [[Graphite]] or [[Cube]]. The *request* function will be invoked with three arguments and another callback function. For example, to implement a metric of random values:
+Returns a new metric using the specified *request* function. If a *name* is specified, the returned metric's toString function will return the specified *name*. This method can be used to define a new data source, in case you don't want to use one of the built-in data sources such as [[Graphite]] or [[Cube]]. The *request* function will be invoked with the *start* time (a Date), the *stop* time (another Date), the *step* interval (a number in milliseconds) and the callback function for when results are available. For example, to implement a metric of random values:
 
 ```js
 context.metric(function(start, stop, step, callback) {
@@ -129,5 +129,7 @@ context.metric(function(start, stop, step, callback) {
   callback(null, values);
 });
 ```
+
+The result *callback* takes two arguments, in Node.js convention: an *error* (which should be null if there was no error, or an Exception if there was), and an array of values (numbers). If some of the data is undefined, the corresponding slots in the array should be NaN.
 
 For another example, see how the built-in [Cube source](/square/cubism/blob/master/src/cube.js#L7-16) is implemented.
