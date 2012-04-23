@@ -1,6 +1,8 @@
 > [Wiki](Home) ▸ [API Reference](API-Reference) ▸ **Horizon**
 
-A [horizon chart](http://vis.berkeley.edu/papers/horizon/). To create a horizon chart, first create a [context](Context). For example:
+![Horizon Chart](horizon.png)
+
+A **horizon chart**. To create a [horizon chart](http://vis.berkeley.edu/papers/horizon/), first create a [context](Context). For example:
 
 ```js
 var context = cubism.context(), // a default context
