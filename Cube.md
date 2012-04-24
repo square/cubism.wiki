@@ -15,7 +15,7 @@ Creates a new [metric](Metric) for the given Cube *expression*. For example, if 
 var requests = cube.metric("sum(request)");
 ```
 
-For more information on metric expressions, see [Cube's documentation](/square/cube/wiki/Queries).
+For more information on metric expressions, see [Cube's documentation](/square/cube/wiki/Query-Syntax).
 
 <a name="toString" href="#wiki-toString">#</a> cube.**toString**()
 
