@@ -1,0 +1,3 @@
+This is a list of tutorials and examples that utilize `cubism`. Feel free to add your tutorial or example to the list below!
+
+* [Move focus more than 1 unit with the keyboard](http://cnnr.me/b/2012/04/my-modification-to-squares-cubism-dot-js/) by [Connor Montgomery](http://twitter.com/connor) discusses how to make the focus move more than just 1 unit, as discussed in [Pull Request #2](https://github.com/square/cubism/pull/2).
