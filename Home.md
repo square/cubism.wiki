@@ -5,7 +5,7 @@
 * [Introduction](http://square.github.com/cubism/)
 * [API Reference](/square/cubism/wiki/API-Reference)
 * [Support](http://stackoverflow.com/questions/tagged/cubism.js)
-* [Tutorials and Examples](https://github.com/square/cubism/wiki/Tutorials-and-Examples)
+* [Tutorials and Talks](https://github.com/square/cubism/wiki/Tutorials)
 
 ## Contributing
 
