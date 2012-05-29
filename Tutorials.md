@@ -1,3 +1,11 @@
-This is a list of tutorials and examples that utilize `cubism`. Feel free to add your tutorial or example to the list below!
+> [Wiki](Home) ▸ **Tutorials**
 
-* [Move focus more than 1 unit with the keyboard](http://cnnr.me/b/2012/04/my-modification-to-squares-cubism-dot-js/) by [Connor Montgomery](http://twitter.com/connor) discusses how to make the focus move more than just 1 unit, as discussed in [Pull Request #2](https://github.com/square/cubism/pull/2).
+Please feel free to add links to your work!
+
+### Specific Techniques
+
+* [Move focus more than 1 unit with the keyboard](http://cnnr.me/b/2012/04/my-modification-to-squares-cubism-dot-js/) - Connor Montgomery
+
+## Talks and Videos
+
+* [Time Series Visualization with Cubism.js](http://vimeo.com/42176902) [(Slides)](http://bost.ocks.org/mike/cubism/intro/) <br>SF Metrics Meetup, May 2012.
