@@ -43,10 +43,6 @@ Create a source for [Graphite metrics](Graphite).
 
 Create a source for [Cube metrics](Cube).
 
-<a name="jolokia" href="#wiki-jolokia">#</a> context.**jolokia**(*url*)
-
-Create a source for [Jolokia metrics](Jolokia).
-
 <a name="constant" href="#wiki-constant">#</a> context.**constant**(*value*)
 
 Create a constant-value [metric](Metric). The specified *value* is coerced to a number.
