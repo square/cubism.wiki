@@ -15,7 +15,7 @@ Creates a new [metric](Metric) for the given Graphite *expression*. For example,
 var foo = graphite.metric("sumSeries(nonNegativeDerivative(exclude(hosts.foo.cpu.*.*,'idle')))");
 ```
 
-For more information on metric expressions, see Graphite's documentation on the [target parameter](http://readthedocs.org/docs/graphite/en/latest/url-api.html#target).
+For more information on metric expressions, see Graphite's documentation on the [target parameter](http://graphite.readthedocs.org/en/latest/render_api.html#target).
 
 <a name="find" href="#wiki-find">#</a> graphite.**find**(*pattern*, *callback*)
 
