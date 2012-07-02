@@ -6,6 +6,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 
 * [cubism.context](Cubism#wiki-context) - create a new context.
 * [cubism.option](Cubism#wiki-option) - parse the query string for an optional parameter.
+* [cubism.options](Cubism#wiki-options) - parse the query string for optional parameters.
 * [cubism.version](Cubism#wiki-version) - determine the current semantic version number.
 
 ## [context](Context)
