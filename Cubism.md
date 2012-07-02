@@ -33,7 +33,7 @@ Parses the query string (`location.search`), returning the values of any query p
 var filters = cubism.options("filter", ["foo*"]);
 ```
 
-Given the query string "?filter=bar*&filter=foo*", the returned value is ["bar*", "foo*"]; however, given no query string, the default value ["foo*"] is returned. This method can be used to make configurable dashboards, often in conjunction with [graphite.find](Graphite#wiki-find).
+Given the query string "?filter=bar\*&filter=foo\*", the returned value is ["bar\*", "foo\*"]; however, given no query string, the default value ["foo\*"] is returned. This method can be used to make configurable dashboards, often in conjunction with [graphite.find](Graphite#wiki-find).
 
 <a name="version" href="#wiki-version">#</a> cubism.**version**
 
