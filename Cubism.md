@@ -25,6 +25,16 @@ var filter = cubism.option("filter", "hosts.foo*");
 
 Given the query string "?filter=hosts.bar*", the returned value is "hosts.bar*"; however, given no query string, the default value "hosts.foo*" is returned. This method can be used to make configurable dashboards, often in conjunction with [graphite.find](Graphite#wiki-find).
 
+<a name="options" href="#wiki-options">#</a> cubism.**options**(*name*[, *values*])
+
+Parses the query string (`location.search`), returning the values of any query parameters with the specified *name*. If no matching parameter is found, then the default *values* are returned; if no default *values* are specified, returns the empty array. For example:
+
+```js
+var filters = cubism.options("filter", ["foo*"]);
+```
+
+Given the query string "?filter=bar*&filter=foo*", the returned value is ["bar*", "foo*"]; however, given no query string, the default value ["foo*"] is returned. This method can be used to make configurable dashboards, often in conjunction with [graphite.find](Graphite#wiki-find).
+
 <a name="version" href="#wiki-version">#</a> cubism.**version**
 
 The [semantic version](http://semver.org/), which is a string of the form "X.Y.Z". *X* is the major version number, *Y* is the minor version number, and *Z* is the patch version number.
