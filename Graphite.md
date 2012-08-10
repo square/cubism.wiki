@@ -17,6 +17,12 @@ var foo = graphite.metric("sumSeries(nonNegativeDerivative(exclude(hosts.foo.cpu
 
 For more information on metric expressions, see Graphite's documentation on the [target parameter](http://graphite.readthedocs.org/en/latest/render_api.html#target).
 
+When the step is 10 seconds, the metric is sent to Graphite as-is; for other step intervals, the metric will be summarized automatically using Graphite's [summarize function](http://graphite.readthedocs.org/en/1.0/functions.html#graphite.render.functions.summarize). The default summation function is "sum", but you can change this using the returned metric's summarize function. For example, to summarize using average:
+
+```js
+var foo = graphite.metric("foo").summarize("avg");
+```
+
 <a name="find" href="#wiki-find">#</a> graphite.**find**(*pattern*, *callback*)
 
 Queries the Graphite server to look for metrics that match the specified *pattern*, invoking the specified *callback* when the results are available. The *callback* is passed two arguments: an *error*, if any, and an array of string *results*. For example, to see which hosts have CPU metrics available, you might say:
