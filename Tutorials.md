@@ -8,4 +8,8 @@ Please feel free to add links to your work!
 
 ## Talks and Videos
 
-* [Time Series Visualization with Cubism.js](http://vimeo.com/42176902) [(Slides)](http://bost.ocks.org/mike/cubism/intro/) <br>SF Metrics Meetup, May 2012.
+* <span id="intro-talk"></span>[Time Series Visualization with Cubism.js](http://vimeo.com/42176902) [(Slides)](http://bost.ocks.org/mike/cubism/intro/) <br>SF Metrics Meetup, May 2012.
+
+## Examples and Demos
+
+* [A horizon chart of stock prices](http://bost.ocks.org/mike/cubism/intro/demo-stocks.html) from the [Time Series Visualization with Cubism.js talk](#intro-talk) above.
