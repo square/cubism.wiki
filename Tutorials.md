@@ -8,7 +8,7 @@ Please feel free to add links to your work!
 
 ## Talks and Videos
 
-* <span id="intro-talk"></span>[Time Series Visualization with Cubism.js](http://vimeo.com/42176902) [(Slides)](http://bost.ocks.org/mike/cubism/intro/) <br>SF Metrics Meetup, May 2012.
+* <span id="intro-talk"></span>[Time Series Visualization with Cubism.js](http://vimeo.com/42176902) ([Slides](http://bost.ocks.org/mike/cubism/intro/)) <br>SF Metrics Meetup, May 2012.
 
 ## Examples and Demos
 
