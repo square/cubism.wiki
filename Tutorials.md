@@ -4,7 +4,7 @@ Please feel free to add links to your work!
 
 ### Specific Techniques
 
-* [Move focus more than 1 unit with the keyboard](http://cnnr.me/b/2012/04/my-modification-to-squares-cubism-dot-js/) - Connor Montgomery
+* [Move focus more than 1 unit with the keyboard](http://cnnr.me/blog/2012/04/26/my-modification-to-squares-cubism-dot-js/) - Connor Montgomery
 
 ## Talks and Videos
 
