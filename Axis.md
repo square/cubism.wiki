@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ **Axis**
+> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ <b>Axis</b>
 
 A thin wrapper on top of D3’s [d3.svg.axis](/mbostock/d3/wiki/SVG-Axes) component that automatically updates whenever the associated [context changes](Context#wiki-on). To create an axis, first create a [context](Context). For example:
 
@@ -7,7 +7,7 @@ var context = cubism.context(), // a default context
     axis = context.axis(); // a default axis
 ```
 
-<a name="_axis" href="#wiki-_axis">#</a> **axis**(*selection*)
+<a name="_axis" href="#wiki-_axis">#</a> <b>axis</b>(<i>selection</i>)
 
 Apply the axis to a [D3 selection](/mbostock/d3/wiki/Selections) or [transition](/mbostock/d3/wiki/Transitions) containing one or more SVG element. For example:
 
@@ -53,45 +53,45 @@ d3.select("body").append("svg")
     });
 ```
 
-<a name="orient" href="#wiki-orient">#</a> axis.**orient**([*orientation*])
+<a name="orient" href="#wiki-orient">#</a> axis.<b>orient</b>([<i>orientation</i>])
 
-Get or set the axis orientation. If *orientation* is specified, sets the axis *orientation* and returns the axis. If *orientation* is not specified, returns the current orientation, which defaults to "bottom". Valid values are "top", "bottom", "left" and "right". For a vertical axis, specify "left" or "right"; for a horizontal axis, specify "top" or "bottom".
+Get or set the axis orientation. If <i>orientation</i> is specified, sets the axis <i>orientation</i> and returns the axis. If <i>orientation</i> is not specified, returns the current orientation, which defaults to "bottom". Valid values are "top", "bottom", "left" and "right". For a vertical axis, specify "left" or "right"; for a horizontal axis, specify "top" or "bottom".
 
-<a name="ticks" href="#wiki-ticks">#</a> axis.**ticks**([*arguments…*])
+<a name="ticks" href="#wiki-ticks">#</a> axis.<b>ticks</b>([<i>arguments…</i>])
 
-Get or set the arguments that are passed to the underlying scale’s tick function. The specified *arguments* are passed to scale.ticks to compute the tick values. For [quantitative scales](/mbostock/d3/wiki/Quantitative-Scales#wiki-linear_ticks), specify the desired tick count such as `axis.ticks(20)`. For [time scales](/mbostock/d3/wiki/Time-Scales#wiki-ticks), you can pass in a count or a function, such as `axis.ticks(d3.time.minutes, 15)`.
+Get or set the arguments that are passed to the underlying scale’s tick function. The specified <i>arguments</i> are passed to scale.ticks to compute the tick values. For [quantitative scales](/mbostock/d3/wiki/Quantitative-Scales#wiki-linear_ticks), specify the desired tick count such as `axis.ticks(20)`. For [time scales](/mbostock/d3/wiki/Time-Scales#wiki-ticks), you can pass in a count or a function, such as `axis.ticks(d3.time.minutes, 15)`.
 
-The *arguments* are also passed to the scale’s tickFormat method to generate the default tick format. Thus, for [log scales](/mbostock/d3/wiki/Quantitative-Scales#wiki-log_tickFormat), you might specify both a count and a tick format function. For example:
+The <i>arguments</i> are also passed to the scale’s tickFormat method to generate the default tick format. Thus, for [log scales](/mbostock/d3/wiki/Quantitative-Scales#wiki-log_tickFormat), you might specify both a count and a tick format function. For example:
 
 ```js
 axis.ticks(20, function(d) { return "$" + d.toFixed(2); });
 ```
 
-<a name="tickSubdivide" href="#wiki-tickSubdivide">#</a> axis.**tickSubdivide**([*count*])
+<a name="tickSubdivide" href="#wiki-tickSubdivide">#</a> axis.<b>tickSubdivide</b>([<i>count</i>])
 
-Get or set the tick subdivision count. If *count* is specified, sets the number of uniform subdivisions to make between major tick marks and returns the axis. If *count* is not specified, returns the current subdivision count which defaults to zero.
+Get or set the tick subdivision count. If <i>count</i> is specified, sets the number of uniform subdivisions to make between major tick marks and returns the axis. If <i>count</i> is not specified, returns the current subdivision count which defaults to zero.
 
-<a name="tickSize" href="#wiki-tickSize">#</a> axis.**tickSize**([*major*[‍[, *minor*], *end*]‍])
+<a name="tickSize" href="#wiki-tickSize">#</a> axis.<b>tickSize</b>([<i>major</i>[‍[, <i>minor</i>], <i>end</i>]‍])
 
 Get or set the size of major, minor and end ticks. The end ticks are determined by the associated scale's domain extent, and are part of the generated path domain rather than a tick line. Note that the end ticks may be close or even overlapping with the first or last tick. An end tick size of 0 suppresses end ticks. For example:
 
 ```js
-axis.tickSize(6); // sets the major, minor and end to 6 
+axis.tickSize(6); // sets the major, minor and end to 6
 axis.tickSize(6, 0); // sets major and minor to 6, end to 0
 axis.tickSize(6, 3, 0); // sets major to 6, minor to 3, and end to 0
 ```
 
-<a name="tickPadding" href="#wiki-tickPadding">#</a> axis.**tickPadding**([*padding*])
+<a name="tickPadding" href="#wiki-tickPadding">#</a> axis.<b>tickPadding</b>([<i>padding</i>])
 
-Set or get the padding between ticks and tick labels. If *padding* is specified, sets the padding to the specified value in pixels and returns the axis. If *padding* is not specified, returns the current padding which defaults to 3 pixels.
+Set or get the padding between ticks and tick labels. If <i>padding</i> is specified, sets the padding to the specified value in pixels and returns the axis. If <i>padding</i> is not specified, returns the current padding which defaults to 3 pixels.
 
-<a name="tickFormat" href="#wiki-tickFormat">#</a> axis.**tickFormat**([*format*])
+<a name="tickFormat" href="#wiki-tickFormat">#</a> axis.<b>tickFormat</b>([<i>format</i>])
 
-Set or get the tick value formatter for labels. If *format* is specified, sets the format to the specified function and returns the axis. If *format* is not specified, returns the current format function, which defaults to null. A null format indicates that the scale's default formatter should be used, which is generated by calling [scale.tickFormat](/mbostock/d3/wiki/Quantitative-Scales#wiki-linear_tickFormat). In this case, the arguments specified by [ticks](#wiki-ticks) are likewise passed to scale.tickFormat. 
+Set or get the tick value formatter for labels. If <i>format</i> is specified, sets the format to the specified function and returns the axis. If <i>format</i> is not specified, returns the current format function, which defaults to null. A null format indicates that the scale's default formatter should be used, which is generated by calling [scale.tickFormat](/mbostock/d3/wiki/Quantitative-Scales#wiki-linear_tickFormat). In this case, the arguments specified by [ticks](#wiki-ticks) are likewise passed to scale.tickFormat.
 
 See [d3.format](/mbostock/d3/wiki/Formatting#wiki-d3_format) for help creating formatters. For example, `axis.tickFormat(d3.format(",.0f"))` will display integers with comma-grouping for thousands.
 
-<a name="remove" href="#wiki-remove">#</a> axis.**remove**(*selection*)
+<a name="remove" href="#wiki-remove">#</a> axis.<b>remove</b>(<i>selection</i>)
 
 Removes the axis from a [D3 selection](/mbostock/d3/wiki/Selections), and removes any associated listeners. This method only removes the contents added by the axis itself; typically, you also want to call [remove](/mbostock/d3/wiki/Selections#wiki-remove) on the selection. For example:
 
@@ -101,4 +101,4 @@ d3.select(".axis")
     .remove();
 ```
 
-Requires that the elements in the selection were previously bound to this axis. 
+Requires that the elements in the selection were previously bound to this axis.

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **API Reference**
+> [Wiki](Home) ▸ <b>API Reference</b>
 
 Everything in Cubism is scoped under the `cubism` namespace. To get started, see [cubism.context](Cubism#wiki-context).
 
@@ -24,7 +24,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.axis](Context#wiki-axis) - create an axis.
 * [context.rule](Context#wiki-rule) - create a rule.
 * [context.focus](Context#wiki-focus) - focus the specified index (for mousemove interaction).
-* [context.scale](Context#wiki-scale) - get the *x*-scale.
+* [context.scale](Context#wiki-scale) - get the <i>x</i>-scale.
 * [context.stop](Context#wiki-stop) - stop the context, pausing any events.
 * [context.start](Context#wiki-start) - restart the context.
 * [context.metric](Context#wiki-metric) - define a new metric implementation.

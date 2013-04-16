@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ **Graphite**
+> [Wiki](Home) ▸ [API Reference](API-Reference) ▸ <b>Graphite</b>
 
 A source for [Graphite](http://graphite.wikidot.com/) metrics. To create a source, first create a [context](Context). Then, use [context.graphite](Context#wiki-graphite) to specify the URL of the Graphite server. For example:
 
@@ -7,9 +7,9 @@ var context = cubism.context(), // a default context
     graphite = context.graphite("http://graphite.example.com");
 ```
 
-<a name="metric" href="#wiki-metric">#</a> graphite.**metric**(*expression*)
+<a name="metric" href="#wiki-metric">#</a> graphite.<b>metric</b>(<i>expression</i>)
 
-Creates a new [metric](Metric) for the given Graphite *expression*. For example, if you were using Graphite in conjunction with [Collectd](http://collectd.org/)'s [CPU plugin](http://collectd.org/wiki/index.php/Plugin:CPU), you could monitor the CPU utilization of the machine "foo" by saying:
+Creates a new [metric](Metric) for the given Graphite <i>expression</i>. For example, if you were using Graphite in conjunction with [Collectd](http://collectd.org/)'s [CPU plugin](http://collectd.org/wiki/index.php/Plugin:CPU), you could monitor the CPU utilization of the machine "foo" by saying:
 
 ```js
 var foo = graphite.metric("sumSeries(nonNegativeDerivative(exclude(hosts.foo.cpu.*.*,'idle')))");
@@ -23,9 +23,9 @@ When the step is 10 seconds, the metric is sent to Graphite as-is; for other ste
 var foo = graphite.metric("foo").summarize("avg");
 ```
 
-<a name="find" href="#wiki-find">#</a> graphite.**find**(*pattern*, *callback*)
+<a name="find" href="#wiki-find">#</a> graphite.<b>find</b>(<i>pattern</i>, <i>callback</i>)
 
-Queries the Graphite server to look for metrics that match the specified *pattern*, invoking the specified *callback* when the results are available. The *callback* is passed two arguments: an *error*, if any, and an array of string *results*. For example, to see which hosts have CPU metrics available, you might say:
+Queries the Graphite server to look for metrics that match the specified <i>pattern</i>, invoking the specified <i>callback</i> when the results are available. The <i>callback</i> is passed two arguments: an <i>error</i>, if any, and an array of string <i>results</i>. For example, to see which hosts have CPU metrics available, you might say:
 
 ```js
 graphite.find("hosts.*.cpu.0", function(error, results) {
@@ -33,6 +33,6 @@ graphite.find("hosts.*.cpu.0", function(error, results) {
 });
 ```
 
-<a name="toString" href="#wiki-toString">#</a> graphite.**toString**()
+<a name="toString" href="#wiki-toString">#</a> graphite.<b>toString</b>()
 
 Returns the URL of the Graphite server; the first argument to the [constructor](#wiki-graphite).

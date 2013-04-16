@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Tutorials**
+> [Wiki](Home) ▸ <b>Tutorials</b>
 
 Please feel free to add links to your work!
 
