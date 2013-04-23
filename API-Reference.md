@@ -97,4 +97,5 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 ## [rule](Rule)
 
 * [rule](Rule#wiki-_rule) - apply a rule generator to a D3 selection.
+* [rule.metric](Rule#wiki-metric) - generate rules at each non-zero value for the given metric.
 * [rule.remove](Rule#wiki-remove) - remove the rule from a D3 selection.
