@@ -17,6 +17,10 @@ d3.select("body").append("div")
     .call(rule);
 ```
 
+<a name="metric" href="#wiki-metric">#</a> rule.<b>metric</b>([<i>metric</i>])
+
+If *metric* is specified, sets this rule’s associated metric and returns the rule. If *metric* is not specified, returns the rule’s current metric which defaults to null. If a metric is associated with the rule, then a rule will be displayed at each non-zero value of the metric; otherwise, only a single rule will be displayed on mouseover at the mouse location. Binding a metric to a rule is a useful way to overlay events on a time-series, such as deploys.
+
 <a name="remove" href="#wiki-remove">#</a> rule.<b>remove</b>(<i>selection</i>)
 
 Removes the rule from a [D3 selection](/mbostock/d3/wiki/Selections), and removes any associated listeners. This method only removes the contents added by the rule itself; typically, you also want to call [remove](/mbostock/d3/wiki/Selections#wiki-remove) on the selection. For example:
