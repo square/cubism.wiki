@@ -45,10 +45,6 @@ Create a source for [Cube metrics](Cube).
 
 <a name="constant" href="#wiki-constant">#</a> context.<b>constant</b>(<i>value</i>)
 
-Create a source for [Librato metrics](Librato).
-
-<a name="constant" href="#wiki-constant">#</a> context.<b>constant</b>(<i>user</i>, <i>token</i>)
-
 Create a constant-value [metric](Metric). The specified <i>value</i> is coerced to a number.
 
 <a name="horizon" href="#wiki-horizon">#</a> context.<b>horizon</b>()
