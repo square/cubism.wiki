@@ -18,6 +18,7 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.on](Context#wiki-on) - add, get or remove a listener for context events.
 * [context.graphite](Context#wiki-graphite) - create a source for Graphite metrics.
 * [context.cube](Context#wiki-cube) - create a source for Cube metrics.
+* [context.librato](Context#wiki-librato) - create a source for Librato metrics.
 * [context.constant](Context#wiki-constant) - create a constant-value metric.
 * [context.horizon](Context#wiki-horizon) - create a horizon chart.
 * [context.comparison](Context#wiki-comparison) - create a comparison chart.
