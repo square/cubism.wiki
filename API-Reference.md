@@ -40,6 +40,10 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [cube.metric](Cube#wiki-metric) - create a Cube metric.
 * [cube.toString](Cube#wiki-toString) - get the Cube host URL.
 
+## [librato](Librato)
+
+* [librato.metric](Librato#wiki-metric) - create a Librato metric.
+
 ## [metric](Metric)
 
 * [metric.valueAt](Metric#wiki-valueAt) - get the value of the metric at the given index.
