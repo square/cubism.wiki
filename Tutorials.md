@@ -3,7 +3,7 @@
 Please feel free to add links to your work!
 
 ### General Tutorials
-* [An Introduction to Cubism](http://xaranke.github.io/articles/cubism-intro/) - Kshitij Aranke
+* [An Introduction to Cubism](http://xaranke.github.io/blog/cubism-intro/) - Kshitij Aranke
 
 ### Specific Techniques
 
