@@ -45,7 +45,7 @@ Create a source for [Cube metrics](Cube).
 
 <a name="cube" href="#wiki-librato">#</a> context.<b>librato</b>(<i>user</i>, <i>token</i>)
 
-Create a source for [Librato metrics](Cube).
+Create a source for [Librato metrics](Librato).
 
 <a name="constant" href="#wiki-constant">#</a> context.<b>constant</b>(<i>value</i>)
 
