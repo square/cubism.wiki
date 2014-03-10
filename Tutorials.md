@@ -16,4 +16,4 @@ Please feel free to add links to your work!
 ## Examples and Demos
 
 * [A horizon chart of stock prices](http://bost.ocks.org/mike/cubism/intro/demo-stocks.html) from the [Time Series Visualization with Cubism.js talk](#intro-talk) above.
-* [Horizon Charts of TwitchPlaysPokemon Inputs](http://http://tppstats.herokuapp.com/) demo.
+* [Horizon Charts of TwitchPlaysPokemon Inputs](http://tppstats.herokuapp.com/) demo.
