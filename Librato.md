@@ -9,9 +9,9 @@ var context = cubism.context(), // a default context
 
 <a name="metric" href="#wiki-metric">#</a> librato.<b>metric</b>(<i>metric name</i>, <i>source</i>)
 
-Creates a new [metric](Metric) for the given librato <i>metric</i>. For example:
+Creates a new [metric](Metric) for the given librato [composite metric query](http://support.metrics.librato.com/knowledgebase/articles/337431-composite-metrics-language-specification). For example:
 
 ```js
-var metrics = librato.metric("hgsc_cpu_used",  "ardmore").alias("cores_used");
+var metrics = librato.metric("sum(series(\"hgsc_cpu_used\",  \"ardmore\"))");
 ```
 
