@@ -3,9 +3,9 @@
 ## Resources
 
 * [Introduction](http://square.github.com/cubism/)
-* [API Reference](../API-Reference)
+* [API Reference](API-Reference)
 * [Support](http://stackoverflow.com/questions/tagged/cubism.js)
-* [Tutorials and Talks](../Tutorials)
+* [Tutorials and Talks](Tutorials)
 
 ## Contributing
 
