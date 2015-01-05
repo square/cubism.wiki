@@ -2,9 +2,6 @@
 
 Please feel free to add links to your work!
 
-### General Tutorials
-* [An Introduction to Cubism](http://xaranke.github.io/blog/cubism-intro/) - Kshitij Aranke
-
 ### Specific Techniques
 
 * [Move focus more than 1 unit with the keyboard](http://cnnr.roon.io/move-more-than-1-unit-with-cubism-js) - Connor Montgomery
