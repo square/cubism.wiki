@@ -30,6 +30,10 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 * [context.start](Context#wiki-start) - restart the context.
 * [context.metric](Context#wiki-metric) - define a new metric implementation.
 
+## [ganglia](Ganglia)
+
+* [ganglia.metric](Ganglia#wiki-metric) - create a Graphite metric.
+
 ## [graphite](Graphite)
 
 * [graphite.metric](Graphite#wiki-metric) - create a Graphite metric.
