@@ -32,7 +32,8 @@ Everything in Cubism is scoped under the `cubism` namespace. To get started, see
 
 ## [ganglia](Ganglia)
 
-* [ganglia.metric](Ganglia#wiki-metric) - create a Ganglia metric.
+* [gangliaWeb.metric](Ganglia#wiki-metric) - create a Ganglia metric.
+* [gangliaWeb.toString](Ganglia#wiki-metric) - returns title of the metric.
 
 ## [graphite](Graphite)
 
