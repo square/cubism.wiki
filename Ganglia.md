@@ -45,6 +45,6 @@ context.on("focus", function(i) {
 
 Please note the **horizon.extent([0, 32])**. Those are minimum and maximum values for your metric. Choose those carefully.
 
-<a name="toString" href="#wiki-toString">#</a> ganglia.<b>toString</b>()
+<a name="toString" href="#wiki-toString">#</a> gangliaWeb.<b>toString</b>()
 
 Returns the title of the Ganglia metric [constructor](#wiki-ganglia).
