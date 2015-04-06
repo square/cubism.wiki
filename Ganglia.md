@@ -11,7 +11,11 @@ var ganglia = context.gangliaWeb( {"host": 'https://ganglia.domain.com', "uriPat
 ```
 After you create the context add some metrics e.g.
 
-```
+<a name="metric" href="#wiki-metric">#</a> gangliaWeb.<b>metric</b>
+
+Creates a new [metric](Metric) for a given Ganglia metric you need to specify clusterName, hostName, metricName and whether it's a report (boolean)
+
+```js
 var load_metrics = [
 ganglia.metric( { "clusterName": "MYCLUSTE", "hostName": "web1", "metricName": "load_one", "isReport": false} ).alias("web load"),
 ganglia.metric( { "clusterName": "MYCLUSTE", "hostName": "web2", "metricName": "load_one", "isReport": false} ).alias("web load")
@@ -20,7 +24,7 @@ ganglia.metric( { "clusterName": "MYCLUSTE", "hostName": "web2", "metricName": "
 
 After that you just need to add some colors to use and append the metrics into the DOM
 
-```
+```js
 var horizon = context.horizon().colors(["#08519c", "#*82bd", "#6baed6", "#fee6ce", "#fdae6b", "#e6550d" ]);
 d3.select("body").selectAll(".axis")
     .data(["top", "bottom"])
@@ -40,3 +44,7 @@ context.on("focus", function(i) {
 ```
 
 Please note the **horizon.extent([0, 32])**. Those are minimum and maximum values for your metric. Choose those carefully.
+
+<a name="toString" href="#wiki-toString">#</a> ganglia.<b>toString</b>()
+
+Returns the title of the Ganglia metric [constructor](#wiki-ganglia).
