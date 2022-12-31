@@ -6,6 +6,8 @@
 * [API Reference](API-Reference)
 * [Support](http://stackoverflow.com/questions/tagged/cubism.js)
 * [Tutorials and Talks](Tutorials)
+* [JS courses](https://skillcombo.com/topic/javascript/)
+
 
 ## Contributing
 
