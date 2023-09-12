@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [API Reference](API-Reference) ▸ <b>Cube</b>
 
-A source for [Cube](http://square.github.com/cube/) metrics. To create a source, first create a [context](Context). Then, use [context.cube](Context#wiki-cube) to specify the URL of the Cube evaluator. For example:
+A source for [Cube](http://square.github.io/cube/) metrics. To create a source, first create a [context](Context). Then, use [context.cube](Context#wiki-cube) to specify the URL of the Cube evaluator. For example:
 
 ```js
 var context = cubism.context(), // a default context
